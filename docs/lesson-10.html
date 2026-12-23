@@ -52,6 +52,15 @@
   footer nav{margin:1rem 0}
   @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
   @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+  #video{margin:1.3rem 0 1.6rem;scroll-margin-top:1rem}
+  #video figcaption{font-size:.93rem;color:var(--soft);margin-bottom:.55rem}
+  #video strong{color:var(--accent)}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:.5rem;outline:1px solid var(--rule)}
+  video:focus-visible{outline:3px solid var(--rust)}
+  video::cue{font-size:78%;background:rgba(10,35,30,.94);color:white}
+  #video details{border-top:0;border-bottom:1px solid var(--rule)}
+  #video summary{font-size:.93rem}
+  @media print{#video{display:none}}
 </style>
 <main>
 <nav aria-label="Course"><a href="index.html#lesson-10">Incerto · All lessons</a><span>Response · 10 / 16</span></nav>
@@ -59,6 +68,29 @@
 <div class="label">Via negativa and unintended harm</div>
 <h1>Could the fix make things worse?</h1>
 <p class="note">Use Lesson 9’s trade-offs to compare a proposed fix with doing less.</p>
+<figure id="video">
+  <figcaption><strong>Via negativa and unintended harm</strong> · Video · 1:29</figcaption>
+  <video controls playsinline preload="none" width="1920" height="1080" aria-label="Via negativa and unintended harm" poster="video/lesson-10.webp" src="video/lesson-10.mp4">
+    <track kind="captions" label="English" srclang="en" src="video/lesson-10.vtt" default>
+  </video>
+  <details><summary>Video transcript</summary>
+    <p>In a hundred bakery orders, six are missing pickup times. Mira adds a second form as a safeguard.</p>
+    <p>On the next hundred, just two have missing times.</p>
+    <p>But on seven other orders, the forms disagree. One says noon. The other says four.</p>
+    <p>If every mistake takes the same effort to fix, did the safeguard help?</p>
+    <p>Six problems became nine. Harm caused by an attempted remedy has a name, iatrogenics.</p>
+    <p>Change one assumption. A missing time takes an hour to track down. A conflict takes one minute.</p>
+    <p>Under the old system, six calls took three hundred and sixty minutes.</p>
+    <p>With two forms, two calls plus seven quick checks take a hundred and twenty-seven. Now the safeguard saves time.</p>
+    <p>There's a third possibility. Taleb calls attention to via negativa, improving something by removing a source of harm.</p>
+    <p>Enter the order once. Give the kitchen and the counter separate views. Keep an independent backup.</p>
+    <p>That cuts out conflicting entries. Someone still has to ask the customer for a missing time.</p>
+    <p>Your team copies every task from a project board into a weekly spreadsheet.</p>
+    <p>What could you stop doing without losing the weekly report?</p>
+    <p>Try exporting a snapshot from the board. Check whether deadlines slip, and how much time you save.</p>
+    <p>When a fix looks successful, count the new problems it creates and what they cost.</p>
+  </details>
+</figure>
 <p class="lead">Mira adds a second order form to prevent mistakes. A week later the two forms disagree. Should she add a third check?</p>
 </header>
 <p>Begin by tracing a single order. A customer changes the pickup time. One employee corrects the counter sheet. The kitchen still has the old copy. A duplicated record has created a new way to be wrong.</p>

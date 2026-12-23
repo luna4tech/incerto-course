@@ -52,6 +52,15 @@
   footer nav{margin:1rem 0}
   @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
   @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+  #video{margin:1.3rem 0 1.6rem;scroll-margin-top:1rem}
+  #video figcaption{font-size:.93rem;color:var(--soft);margin-bottom:.55rem}
+  #video strong{color:var(--accent)}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:.5rem;outline:1px solid var(--rule)}
+  video:focus-visible{outline:3px solid var(--rust)}
+  video::cue{font-size:78%;background:rgba(10,35,30,.94);color:white}
+  #video details{border-top:0;border-bottom:1px solid var(--rule)}
+  #video summary{font-size:.93rem}
+  @media print{#video{display:none}}
 </style>
 <main>
 <nav aria-label="Course"><a href="index.html#lesson-12">Incerto · All lessons</a><span>Response · 12 / 16</span></nav>
@@ -59,6 +68,29 @@
 <div class="label">Optionality and experimentation</div>
 <h1>What is the freedom to change your mind worth?</h1>
 <p class="note">Use Lesson 8’s payoffs to put a price on the ability to walk away.</p>
+<figure id="video">
+  <figcaption><strong>Optionality and experimentation</strong> · Video · 1:33</figcaption>
+  <video controls playsinline preload="none" width="1920" height="1080" aria-label="Optionality and experimentation" poster="video/lesson-12.webp" src="video/lesson-12.mp4">
+    <track kind="captions" label="English" srclang="en" src="video/lesson-12.vtt" default>
+  </video>
+  <details><summary>Video transcript</summary>
+    <p>In an old story, Thales reserves olive presses before the harvest. A bumper crop makes access valuable.</p>
+    <p>Notice what he bought. He could decide later whether to use the presses. That freedom is an option.</p>
+    <p>Mira pays twenty coins to reserve a kitchen. On Friday, after seeing the orders, she can pay another hundred to use it.</p>
+    <p>No orders? Walk away. She's out twenty coins.</p>
+    <p>On a busy Friday the orders bring in three hundred after ingredients. Subtract both payments. She keeps a hundred and eighty.</p>
+    <p>A binding rental for a hundred would earn more on busy days. But she'd owe the full hundred even on quiet days.</p>
+    <p>It's Friday now. The reservation fee is gone. Orders would bring in a hundred and five after ingredients.</p>
+    <p>Should she use the kitchen?</p>
+    <p>Yes. Pay a hundred to bring in a hundred and five. She loses fifteen overall. Walking away loses twenty.</p>
+    <p>Using the kitchen is worth it today. Buying the reservation in the first place is a different question.</p>
+    <p>Try ten Fridays. Nine quiet days cost a hundred and eighty. One busy day earns it back. That's only breaking even.</p>
+    <p>You've paid ten coins to hold a seat. The ticket costs another forty. Seeing the show is worth forty-five to you.</p>
+    <p>Do you go?</p>
+    <p>Yes. Going adds five from here, even though you wouldn't have paid fifty up front.</p>
+    <p>Separate the price of keeping a choice open from the cost of using it.</p>
+  </details>
+</figure>
 <p class="lead">For 20 coins Mira can reserve a larger kitchen for Saturday. On Friday she can take it for another 100 coins or decline. Is she buying kitchen space or buying time to learn?</p>
 </header>
 <p>Taleb retells Aristotle’s story of Thales, who secured access to olive presses before the harvest. When the crop was abundant, many growers wanted those presses. One reading celebrates a clever harvest forecast. Taleb draws our attention to the terms Thales arranged before he knew the outcome.</p>

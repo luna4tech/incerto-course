@@ -52,6 +52,15 @@
   footer nav{margin:1rem 0}
   @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
   @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+  #video{margin:1.3rem 0 1.6rem;scroll-margin-top:1rem}
+  #video figcaption{font-size:.93rem;color:var(--soft);margin-bottom:.55rem}
+  #video strong{color:var(--accent)}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:.5rem;outline:1px solid var(--rule)}
+  video:focus-visible{outline:3px solid var(--rust)}
+  video::cue{font-size:78%;background:rgba(10,35,30,.94);color:white}
+  #video details{border-top:0;border-bottom:1px solid var(--rule)}
+  #video summary{font-size:.93rem}
+  @media print{#video{display:none}}
 </style>
 <main>
 <nav aria-label="Course"><a href="index.html#lesson-09">Incerto · All lessons</a><span>Response · 09 / 16</span></nav>
@@ -59,6 +68,28 @@
 <div class="label">Fragile, robust and antifragile</div>
 <h1>What breaks, what holds steady, and what improves?</h1>
 <p class="note">Use Lesson 8’s uneven payoffs to predict how a change in the size of a shock affects a system.</p>
+<figure id="video">
+  <figcaption><strong>Fragile, robust and antifragile</strong> · Video · 1:26</figcaption>
+  <video controls playsinline preload="none" width="1920" height="1080" aria-label="Fragile, robust and antifragile" poster="video/lesson-09.webp" src="video/lesson-09.mp4">
+    <track kind="captions" label="English" srclang="en" src="video/lesson-09.vtt" default>
+  </video>
+  <details><summary>Video transcript</summary>
+    <p>Mira can fill sixty orders an hour. Customers who can't get served leave.</p>
+    <p>Fifty orders arrive in the first hour, fifty in the second. She fills all one hundred.</p>
+    <p>Now all hundred arrive in the first hour. Nobody comes in the second.</p>
+    <p>Can the quiet hour make up for the rush?</p>
+    <p>No. Forty customers have already left. With the same total demand, more variation hurts her. That's fragility.</p>
+    <p>Suppose everyone will wait an hour. She fills sixty orders, then forty. A waiting list makes sales robust to this rush.</p>
+    <p>Could variation actually help? Mira runs small, uneven practice orders and spots a bottleneck in packing.</p>
+    <p>If the time saved beats the cost of practice, her team gains from the variation. That's an antifragile response.</p>
+    <p>Dose matters. A small drill can teach. A flood of orders can shut the bakery down.</p>
+    <p>And ask who gains. A neighborhood might get better restaurants as weaker ones close. Their owners still lose.</p>
+    <p>Here's a website that handles a traffic spike and goes back to exactly the way it was.</p>
+    <p>Robust or antifragile?</p>
+    <p>Robust. To claim a benefit, show what improved because of the spike, after counting the cost.</p>
+    <p>Hold the total steady. Change how unevenly it arrives. What gets worse, stays the same, or gets better?</p>
+  </details>
+</figure>
 <p class="lead">Mira receives 100 orders in two hours. Does it matter whether 50 arrive each hour or all 100 arrive at once?</p>
 </header>
 <p>Her oven can handle 60 orders each hour. Customers who cannot be served that hour leave. With 50 orders each hour, Mira fills all 100. With 100 in the first hour and none in the second, she fills 60. The unused second hour cannot bring back 40 customers.</p>

@@ -16,6 +16,10 @@ const videos = new Map([
   ['lesson-06', '1:29'],
   ['lesson-07', '1:22'],
   ['lesson-08', '1:30'],
+  ['lesson-09', '1:26'],
+  ['lesson-10', '1:29'],
+  ['lesson-11', '1:33'],
+  ['lesson-12', '1:33'],
 ]);
 
 // Only published exports live in docs/video. Rebuilding needs no local production files.

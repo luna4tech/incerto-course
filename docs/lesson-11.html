@@ -52,6 +52,15 @@
   footer nav{margin:1rem 0}
   @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
   @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+  #video{margin:1.3rem 0 1.6rem;scroll-margin-top:1rem}
+  #video figcaption{font-size:.93rem;color:var(--soft);margin-bottom:.55rem}
+  #video strong{color:var(--accent)}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:.5rem;outline:1px solid var(--rule)}
+  video:focus-visible{outline:3px solid var(--rust)}
+  video::cue{font-size:78%;background:rgba(10,35,30,.94);color:white}
+  #video details{border-top:0;border-bottom:1px solid var(--rule)}
+  #video summary{font-size:.93rem}
+  @media print{#video{display:none}}
 </style>
 <main>
 <nav aria-label="Course"><a href="index.html#lesson-11">Incerto · All lessons</a><span>Response · 11 / 16</span></nav>
@@ -59,6 +68,30 @@
 <div class="label">The Lindy effect</div>
 <h1>When is age evidence of staying power?</h1>
 <p class="note">Revisit survivorship bias from Lesson 2 and the turkey from Lesson 5 to decide what age can tell you.</p>
+<figure id="video">
+  <figcaption><strong>The Lindy effect</strong> · Video · 1:33</figcaption>
+  <video controls playsinline preload="none" width="1920" height="1080" aria-label="The Lindy effect" poster="video/lesson-11.webp" src="video/lesson-11.mp4">
+    <track kind="captions" label="English" srclang="en" src="video/lesson-11.vtt" default>
+  </video>
+  <details><summary>Video transcript</summary>
+    <p>Mira's cookbook dates from nineteen fifty. Its spine is cracking, but one recipe is still in daily use.</p>
+    <p>Paper wears out. A recipe can travel from kitchen to kitchen in fresh copies.</p>
+    <p>For some things that can be copied, a longer past suggests a longer remaining life. That's the Lindy effect.</p>
+    <p>Imagine a hundred recipes. Eighty stay popular for two years. Twenty last for fifty.</p>
+    <p>At age one, the first group has one year left. The others have forty-nine.</p>
+    <p>Across all hundred, that averages ten point six more years.</p>
+    <p>Jump to year three. You're handed a recipe that's still popular.</p>
+    <p>How much longer will it last in this example?</p>
+    <p>Forty-seven years. Only the long-lived recipes remain. Survival gave you information about which group you picked.</p>
+    <p>Push ahead to age four. Now there's only forty-six years left. Our example doesn't give a universal rule.</p>
+    <p>A stronger version of Lindy predicts remaining life proportional to age. That needs a particular survival pattern.</p>
+    <p>Remember the turkey. If the end date is fixed, another day brings it closer.</p>
+    <p>Your archive uses a file format that's been around for thirty years.</p>
+    <p>Is age alone enough reason to trust it?</p>
+    <p>Check whether several independent programs still read it. Restore a real file and see what survives.</p>
+    <p>Ask what can wear out, what can be copied, and what surviving this long actually tells you.</p>
+  </details>
+</figure>
 <p class="lead">Mira inherits a cookbook printed in 1950. Its pages are falling out. The family still uses one recipe every week. Which of the two is growing old?</p>
 </header>
 <p>The binding wears each time someone opens the book. Copy the recipe onto a fresh sheet and it can continue without carrying over the damage. One is a physical copy. The other is a pattern that people can reproduce.</p>
