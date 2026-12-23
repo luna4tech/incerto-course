@@ -52,6 +52,15 @@
   footer nav{margin:1rem 0}
   @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
   @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+  #video{margin:1.3rem 0 1.6rem;scroll-margin-top:1rem}
+  #video figcaption{font-size:.93rem;color:var(--soft);margin-bottom:.55rem}
+  #video strong{color:var(--accent)}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:.5rem;outline:1px solid var(--rule)}
+  video:focus-visible{outline:3px solid var(--rust)}
+  video::cue{font-size:78%;background:rgba(10,35,30,.94);color:white}
+  #video details{border-top:0;border-bottom:1px solid var(--rule)}
+  #video summary{font-size:.93rem}
+  @media print{#video{display:none}}
 </style>
 <main>
 <nav aria-label="Course"><a href="index.html#lesson-08">Incerto · All lessons</a><span>Surprise · 08 / 16</span></nav>
@@ -59,6 +68,30 @@
 <div class="label">Frequency and size</div>
 <h1>How can you win 999 times in 1,000 and still lose money?</h1>
 <p class="note">Use the mean from Lesson 6 to compare how often you win with how much each result is worth.</p>
+<figure id="video">
+  <figcaption><strong>Frequency and size</strong> · Video · 1:30</figcaption>
+  <video controls playsinline preload="none" width="1920" height="1080" aria-label="Frequency and size" poster="video/lesson-08.webp" src="video/lesson-08.mp4">
+    <track kind="captions" label="English" srclang="en" src="video/lesson-08.vtt" default>
+  </video>
+  <details><summary>Video transcript</summary>
+    <p>A box contains a thousand tickets. Each is equally likely to come out.</p>
+    <p>Nine hundred and ninety-nine pay you one coin each.</p>
+    <p>The remaining ticket costs you ten thousand coins if you draw it.</p>
+    <p>You'll almost certainly win on one draw. Would you take the bet?</p>
+    <p>Imagine buying the whole box. All the winning tickets together earn nine hundred and ninety-nine coins.</p>
+    <p>One losing ticket wipes out those gains and leaves you down nine thousand and one.</p>
+    <p>Divide by a thousand. On average, you lose just over nine coins per draw.</p>
+    <p>Shrink that one loss to five hundred coins. The box now makes a profit, with exactly the same chance of winning.</p>
+    <p>The break-even loss is nine hundred and ninety-nine coins. We knew about this losing ticket all along.</p>
+    <p>Now consider a delivery contract. On time, you earn fifty coins. Late, you pay two thousand.</p>
+    <p>You need forty good deliveries to offset one penalty. Could you even stay open long enough to make them?</p>
+    <p>Try a smaller game. Nine cards pay four coins each. The tenth costs you thirty.</p>
+    <p>Is the average payoff positive or negative?</p>
+    <p>Nine times four gives thirty-six. Subtract thirty. That's six coins across ten cards.</p>
+    <p>So you earn six tenths of a coin on average, though you could still lose thirty on your first draw.</p>
+    <p>Ask how often you lose, how much you lose, and whether you can afford that loss.</p>
+  </details>
+</figure>
 <p class="lead">You win one coin on 999 tickets out of a thousand. The remaining ticket costs you 10,000 coins. Would you agree to draw one at random?</p>
 </header>
 <p>Suppose each ticket is equally likely. Imagine collecting the result of every ticket once. The winning tickets bring in 999 coins. The remaining ticket takes away 10,000. Together they lose 9,001 coins.</p>

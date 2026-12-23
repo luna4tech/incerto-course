@@ -4,7 +4,7 @@ An independent, beginner-friendly course on Nassim Nicholas Taleb’s five *Ince
 
 [Open the course](https://luna4tech.github.io/incerto-course/) · [Start Lesson 1](https://luna4tech.github.io/incerto-course/lesson-01.html) · [Try the final case](https://luna4tech.github.io/incerto-course/final-task.html)
 
-The first four lessons include narrated videos, English captions and expandable transcripts. Use the [Part I watch links](https://luna4tech.github.io/incerto-course/#evidence) to go straight to a video.
+Lessons 1–8 include narrated videos, English captions and expandable transcripts. Use the **Watch** link next to any video on the [course index](https://luna4tech.github.io/incerto-course/) to jump straight to the player.
 
 ## Read offline
 

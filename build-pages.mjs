@@ -12,6 +12,10 @@ const videos = new Map([
   ['lesson-02', '2:12'],
   ['lesson-03', '2:09'],
   ['lesson-04', '2:10'],
+  ['lesson-05', '1:26'],
+  ['lesson-06', '1:29'],
+  ['lesson-07', '1:22'],
+  ['lesson-08', '1:30'],
 ]);
 
 // Only published exports live in docs/video. Rebuilding needs no local production files.
@@ -22,7 +26,7 @@ async function addVideos(name, html) {
       if (!entry.test(html)) throw new Error(`Missing course entry for ${slug}`);
       html = html.replace(entry, `$1<a href="${slug}.html#video" class="watch" aria-label="Watch lesson ${Number(slug.slice(-2))}, ${duration}"><span aria-hidden="true">▶</span> Watch · ${duration}</a></span>`);
     }
-    return html.replace('</style>', `  #evidence .topic{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem 1rem;justify-content:space-between}
+    return html.replace('</style>', `  section li .topic{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem 1rem;justify-content:space-between}
   .watch{font-size:.9rem;text-decoration:none;font-variant-numeric:tabular-nums}
   .watch span{font-size:.75em}.watch:hover{text-decoration:underline}
   @media print{.watch{display:none}}

@@ -52,6 +52,15 @@
   footer nav{margin:1rem 0}
   @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
   @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+  #video{margin:1.3rem 0 1.6rem;scroll-margin-top:1rem}
+  #video figcaption{font-size:.93rem;color:var(--soft);margin-bottom:.55rem}
+  #video strong{color:var(--accent)}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:.5rem;outline:1px solid var(--rule)}
+  video:focus-visible{outline:3px solid var(--rust)}
+  video::cue{font-size:78%;background:rgba(10,35,30,.94);color:white}
+  #video details{border-top:0;border-bottom:1px solid var(--rule)}
+  #video summary{font-size:.93rem}
+  @media print{#video{display:none}}
 </style>
 <main>
 <nav aria-label="Course"><a href="index.html#lesson-05">Incerto · All lessons</a><span>Surprise · 05 / 16</span></nav>
@@ -59,6 +68,30 @@
 <div class="label">The problem of induction</div>
 <h1>What can a thousand quiet days prove?</h1>
 <p class="note">Build on Lesson 4 by asking what even a perfectly accurate record leaves out.</p>
+<figure id="video">
+  <figcaption><strong>The problem of induction</strong> · Video · 1:26</figcaption>
+  <video controls playsinline preload="none" width="1920" height="1080" aria-label="The problem of induction" poster="video/lesson-05.webp" src="video/lesson-05.mp4">
+    <track kind="captions" label="English" srclang="en" src="video/lesson-05.vtt" default>
+  </video>
+  <details><summary>Video transcript</summary>
+    <p>Every morning, a farmer walks up to a turkey with a bucket of food.</p>
+    <p>By the thousandth morning, the turkey has a thousand reasons to trust that farmer.</p>
+    <p>The farmer's footsteps are coming down the path again. What does the turkey expect?</p>
+    <p>Breakfast. But it's the day before a holiday, and the farmer has other plans.</p>
+    <p>Imagine two farms. On one, birds get fed for life.</p>
+    <p>On the other, they're fed until a date circled on a calendar.</p>
+    <p>For a thousand mornings, both rules predict exactly what the turkey sees.</p>
+    <p>That's the problem of induction. A perfect record can't prove that the pattern will continue.</p>
+    <p>At her bakery, Mira sells forty sandwiches to one office every Monday for a year.</p>
+    <p>She wants a bigger oven. Then she learns the office is a project team that disbands next month.</p>
+    <p>Fifty-two orders depended on one decision. Another week of sales would tell her less than one phone call.</p>
+    <p>Forty separate neighbors would spread that risk, though a street closure could still affect them all.</p>
+    <p>Your turn. A free design app has held the only editable copies of your work for six years.</p>
+    <p>Before relying on a seventh year, what would you check?</p>
+    <p>Find out who funds the service. Export a project and try opening it somewhere else.</p>
+    <p>When the record looks perfect, ask whose calendar you haven't seen.</p>
+  </details>
+</figure>
 <p class="lead">Every morning for a thousand days, someone brings a turkey food. On which evening might the turkey feel most confident about breakfast?</p>
 </header>
 <p>On the thousandth evening, the bird has a thousand observations in favour of another meal. The person feeding it knows that tomorrow is the holiday for which the turkey has been raised.</p>

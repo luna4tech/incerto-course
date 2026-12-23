@@ -52,6 +52,15 @@
   footer nav{margin:1rem 0}
   @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
   @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+  #video{margin:1.3rem 0 1.6rem;scroll-margin-top:1rem}
+  #video figcaption{font-size:.93rem;color:var(--soft);margin-bottom:.55rem}
+  #video strong{color:var(--accent)}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:.5rem;outline:1px solid var(--rule)}
+  video:focus-visible{outline:3px solid var(--rust)}
+  video::cue{font-size:78%;background:rgba(10,35,30,.94);color:white}
+  #video details{border-top:0;border-bottom:1px solid var(--rule)}
+  #video summary{font-size:.93rem}
+  @media print{#video{display:none}}
 </style>
 <main>
 <nav aria-label="Course"><a href="index.html#lesson-06">Incerto · All lessons</a><span>Surprise · 06 / 16</span></nav>
@@ -59,6 +68,30 @@
 <div class="label">Mediocristan and Extremistan</div>
 <h1>Can one observation change the whole picture?</h1>
 <p class="note">Use Lesson 5’s question about dependence to test how much one observation can move an average.</p>
+<figure id="video">
+  <figcaption><strong>Mediocristan and Extremistan</strong> · Video · 1:29</figcaption>
+  <video controls playsinline preload="none" width="1920" height="1080" aria-label="Mediocristan and Extremistan" poster="video/lesson-06.webp" src="video/lesson-06.mp4">
+    <track kind="captions" label="English" srclang="en" src="video/lesson-06.vtt" default>
+  </video>
+  <details><summary>Video transcript</summary>
+    <p>A hundred people in a hall average a hundred and seventy centimeters tall.</p>
+    <p>A basketball player walks in. She's two hundred and twenty centimeters tall.</p>
+    <p>Would you move your estimate of the average up by even one centimeter?</p>
+    <p>No. Her extra fifty centimeters get shared across a hundred and one people. That's about half a centimeter each.</p>
+    <p>Now give each of the original hundred people ten thousand coins. Together they hold a million.</p>
+    <p>Our guest walks in with a million and twenty thousand coins of her own.</p>
+    <p>Divide the new total by a hundred and one. The average has doubled to twenty thousand.</p>
+    <p>Yet the person in the middle, number fifty-one in order of wealth, still has ten thousand.</p>
+    <p>Taleb calls the world of human height Mediocristan. Biological limits keep one guest from dominating a large crowd.</p>
+    <p>Wealth belongs in Extremistan. A single observation can outweigh all the others combined.</p>
+    <p>That tells you what's possible. It doesn't tell you how often a millionaire will walk in.</p>
+    <p>Mira posts five recipes online. Four get ten views each.</p>
+    <p>The fifth gets nine hundred and sixty.</p>
+    <p>Would two hundred views, the average, describe a typical post?</p>
+    <p>The middle post got just ten. One recipe accounts for almost all the attention.</p>
+    <p>An oven limits how many loaves Mira can bake. What limits how far her recipe can travel?</p>
+  </details>
+</figure>
 <p class="lead">One more person walks into a room of 100 adults. Could the average height double? Could the average wealth double?</p>
 </header>
 <p>The arithmetic mean, often called the average, is a total divided by a count. Begin with 100 people averaging 170 cm. Their heights add to 17,000 cm. Add a very tall person of 220 cm. The new average is 17,220 ÷ 101, or about 170.5 cm.</p>
