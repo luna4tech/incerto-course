@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>07 · Black Swans and hindsight | Incerto</title>
+<style>
+
+  :root{color-scheme:light dark;--paper:#faf8f1;--ink:#202c2b;--soft:#52605c;--accent:#00665a;--rust:#9c4126;--rule:#cdcfc3;--wash:#e6efe8}
+  @media(prefers-color-scheme:dark){:root{--paper:#15201f;--ink:#f3f2e7;--soft:#bfcbc5;--accent:#89dac3;--rust:#ffb290;--rule:#40504a;--wash:#203632}}
+  *{box-sizing:border-box}
+  body{margin:0 auto;background:var(--paper);color:var(--ink);font:1.04rem/1.55 system-ui,sans-serif;max-width:49rem;padding:clamp(1.1rem,5vw,3rem)}
+  h1,h2,h3,.lead{font-family:Georgia,serif;font-weight:normal;line-height:1.15;text-wrap:pretty}
+  h1{font-size:clamp(4rem,14vw,6.5rem);margin:.3rem 0;letter-spacing:-.055em}
+  h2{font-size:clamp(1.8rem,5vw,2.35rem);margin:.5rem 0 1.3rem}
+  h3{font-size:1.35rem;font-weight:bold;line-height:1.3;margin:0}
+  .lead{font-size:clamp(1.5rem,4vw,2rem);line-height:1.24;margin:.7rem 0 1.2rem}
+  .label{font-size:.78rem;font-weight:700;color:var(--rust);text-transform:uppercase;letter-spacing:.12em}
+  a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+  a:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  p{margin:.6rem 0}
+  nav{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;border-block:1px solid var(--rule);padding:.9rem 0;margin:1.6rem 0 1rem;font-size:.93rem}
+
+  body{line-height:1.65;max-width:48rem;padding-top:1rem}
+  nav{justify-content:space-between;align-items:center;margin:.5rem 0 2.3rem}
+  nav a{font-weight:600}
+  h1{font-size:clamp(2rem,6.3vw,3.2rem);letter-spacing:-.03em;margin:.6rem 0 1rem}
+  .lead{font-size:clamp(1.3rem,4.2vw,1.68rem);line-height:1.4}
+  h2{font-size:1.7rem;line-height:1.25;margin:1.8rem 0 .55rem}
+  p{margin:.8rem 0}
+  .note,footer,small{font-size:.92rem;color:var(--soft)}
+  .read{border-block:1px solid var(--rule);padding:1rem 0;margin:1.5rem 0}
+  .read p{margin:0 0 .4rem}
+  .take{border-left:3px solid var(--rust);padding-left:1rem;font:1.28rem/1.45 Georgia,serif;margin:1.8rem 0}
+  section,aside{padding:clamp(1rem,4vw,1.55rem);background:var(--wash);margin:1.7rem 0}
+  section h2,aside h2{margin-top:0}
+  section p:last-child,aside p:last-child{margin-bottom:0}
+  summary,button{font:600 1rem/1.5 system-ui,sans-serif;cursor:pointer;color:var(--accent)}
+  summary{padding:.6rem 0}
+  details{border-top:1px solid var(--rule)}
+  :focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  table{width:100%;font-size:.94rem;border-collapse:collapse;margin:1rem 0;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:.5rem .32rem;border-bottom:1px solid var(--rule);vertical-align:top;overflow-wrap:anywhere}
+  th{font-weight:600}
+  .math{font-variant-numeric:tabular-nums;font-weight:600;margin:1rem 0;color:var(--accent)}
+  button{background:var(--paper);border:1px solid var(--accent);padding:.4rem .8rem;border-radius:4px}
+  input[type=range]{width:100%;accent-color:var(--accent);margin:1rem 0;cursor:pointer}
+  .meter{height:.7rem;overflow:hidden;background:var(--rule);margin:.4rem 0 1rem}
+  .meter span{display:block;background:var(--accent);height:100%}
+  .meter.loss span{background:var(--rust)}
+  output{display:block;margin-bottom:.8rem;font-variant-numeric:tabular-nums}
+  footer{margin-top:2rem}
+  footer nav{margin:1rem 0}
+  @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
+  @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+</style>
+<main>
+<nav aria-label="Course"><a href="index.html#lesson-07">Incerto · All lessons</a><span>Surprise · 07 / 16</span></nav>
+<header>
+<div class="label">Black Swans and hindsight</div>
+<h1>What makes a surprise a Black Swan?</h1>
+<p class="note">Combine Lesson 3’s stories with Lesson 6’s extreme observations to test a claim about surprise.</p>
+<p class="lead">A bakery sells ten times its usual number of loaves on a festival day. The owner calls it a Black Swan. Her assistant points to a stack of orders placed a month ago. Who has the better case?</p>
+</header>
+<p>For the assistant, the orders supplied evidence in advance. The event was large, yet it fell within what she had reason to expect. To see why that matters, start with the bird behind Taleb’s metaphor.</p>
+<p>A person who has only seen white swans might conclude that every swan is white. One black bird is enough to overturn the universal claim. No equally simple count of white birds proves it for all places and times.</p>
+<p>Taleb adds two more elements when he describes events that reshape our lives. In his usage, a <strong>Black Swan</strong> lies outside ordinary expectations, has an extreme impact, and attracts explanations afterward that make it seem predictable all along.</p>
+<div class="read"><p><strong>Read with a question in mind.</strong> How does Taleb distinguish the logical lesson of the bird from the impact of a historical event?</p><small>The Black Swan · Prologue, pp. 521–522</small></div>
+<h2>An unexpected success</h2>
+<p>Imagine that Mira posts a short video so her niece can learn to fold dough. An artist samples the sound of the dough hitting the counter. The sound becomes part of a worldwide hit, and licensing it earns Mira more than a decade of bread sales.</p>
+<p>Beforehand, her plan allowed for a few family views. The outcome changes what she can afford to do. Afterwards, commentators explain that the bakery’s distinctive rhythm made fame inevitable.</p>
+<p>Under those assumptions, the episode fits all three features for Mira. A Black Swan can be welcome. Notice how little the explanation tells us about which of thousands of other kitchen sounds would become famous.</p>
+<h2>Whose surprise?</h2>
+<p>Suppose instead the artist had commissioned the recording and agreed to the payment in advance. The public might still be astonished. Mira would be collecting an agreed fee. Taleb explicitly discusses this difference between observers in his postscript, p. 925, point 3.</p>
+<p>A written record of expectations helps us resist hindsight. It also protects against a convenient excuse. Sometimes someone says “nobody could have known” when a colleague had warned them in writing.</p>
+<section aria-label="Practice"><h2>Try it yourself</h2>
+<p>A courier’s van breaks down on an ordinary route. The repair costs less than one day’s revenue. A second courier loses its only contract after months of written warnings. Which event fits Taleb’s definition?</p>
+<details><summary>Compare your reasoning</summary>
+<p>Neither case gives us all three features. The repair has little impact. Losing the contract may be devastating, yet the warnings made it a live possibility. A precisely unknown date does not make an already recognized danger unimaginable.</p>
+</details></section>
+<p class="take">Ask what people could reasonably see beforehand, how much changed and what became “obvious” only afterwards.</p>
+<p>Some losses are known possibilities and still get ignored. Why might someone enthusiastically accept a losing bargain?</p>
+</main>
+<footer>
+<nav aria-label="Continue"><a rel="prev" href="lesson-06.html">← Lesson 06</a>
+<a rel="next" href="lesson-08.html">Lesson 08 →</a></nav>
+PDF pages refer to the five-book Random House omnibus. The bakery, practice cases and interactive models are invented for this course.
+</footer>
+</html>

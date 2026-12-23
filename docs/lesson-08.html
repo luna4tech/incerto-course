@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>08 · Frequency and size | Incerto</title>
+<style>
+
+  :root{color-scheme:light dark;--paper:#faf8f1;--ink:#202c2b;--soft:#52605c;--accent:#00665a;--rust:#9c4126;--rule:#cdcfc3;--wash:#e6efe8}
+  @media(prefers-color-scheme:dark){:root{--paper:#15201f;--ink:#f3f2e7;--soft:#bfcbc5;--accent:#89dac3;--rust:#ffb290;--rule:#40504a;--wash:#203632}}
+  *{box-sizing:border-box}
+  body{margin:0 auto;background:var(--paper);color:var(--ink);font:1.04rem/1.55 system-ui,sans-serif;max-width:49rem;padding:clamp(1.1rem,5vw,3rem)}
+  h1,h2,h3,.lead{font-family:Georgia,serif;font-weight:normal;line-height:1.15;text-wrap:pretty}
+  h1{font-size:clamp(4rem,14vw,6.5rem);margin:.3rem 0;letter-spacing:-.055em}
+  h2{font-size:clamp(1.8rem,5vw,2.35rem);margin:.5rem 0 1.3rem}
+  h3{font-size:1.35rem;font-weight:bold;line-height:1.3;margin:0}
+  .lead{font-size:clamp(1.5rem,4vw,2rem);line-height:1.24;margin:.7rem 0 1.2rem}
+  .label{font-size:.78rem;font-weight:700;color:var(--rust);text-transform:uppercase;letter-spacing:.12em}
+  a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+  a:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  p{margin:.6rem 0}
+  nav{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;border-block:1px solid var(--rule);padding:.9rem 0;margin:1.6rem 0 1rem;font-size:.93rem}
+
+  body{line-height:1.65;max-width:48rem;padding-top:1rem}
+  nav{justify-content:space-between;align-items:center;margin:.5rem 0 2.3rem}
+  nav a{font-weight:600}
+  h1{font-size:clamp(2rem,6.3vw,3.2rem);letter-spacing:-.03em;margin:.6rem 0 1rem}
+  .lead{font-size:clamp(1.3rem,4.2vw,1.68rem);line-height:1.4}
+  h2{font-size:1.7rem;line-height:1.25;margin:1.8rem 0 .55rem}
+  p{margin:.8rem 0}
+  .note,footer,small{font-size:.92rem;color:var(--soft)}
+  .read{border-block:1px solid var(--rule);padding:1rem 0;margin:1.5rem 0}
+  .read p{margin:0 0 .4rem}
+  .take{border-left:3px solid var(--rust);padding-left:1rem;font:1.28rem/1.45 Georgia,serif;margin:1.8rem 0}
+  section,aside{padding:clamp(1rem,4vw,1.55rem);background:var(--wash);margin:1.7rem 0}
+  section h2,aside h2{margin-top:0}
+  section p:last-child,aside p:last-child{margin-bottom:0}
+  summary,button{font:600 1rem/1.5 system-ui,sans-serif;cursor:pointer;color:var(--accent)}
+  summary{padding:.6rem 0}
+  details{border-top:1px solid var(--rule)}
+  :focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  table{width:100%;font-size:.94rem;border-collapse:collapse;margin:1rem 0;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:.5rem .32rem;border-bottom:1px solid var(--rule);vertical-align:top;overflow-wrap:anywhere}
+  th{font-weight:600}
+  .math{font-variant-numeric:tabular-nums;font-weight:600;margin:1rem 0;color:var(--accent)}
+  button{background:var(--paper);border:1px solid var(--accent);padding:.4rem .8rem;border-radius:4px}
+  input[type=range]{width:100%;accent-color:var(--accent);margin:1rem 0;cursor:pointer}
+  .meter{height:.7rem;overflow:hidden;background:var(--rule);margin:.4rem 0 1rem}
+  .meter span{display:block;background:var(--accent);height:100%}
+  .meter.loss span{background:var(--rust)}
+  output{display:block;margin-bottom:.8rem;font-variant-numeric:tabular-nums}
+  footer{margin-top:2rem}
+  footer nav{margin:1rem 0}
+  @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
+  @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+</style>
+<main>
+<nav aria-label="Course"><a href="index.html#lesson-08">Incerto · All lessons</a><span>Surprise · 08 / 16</span></nav>
+<header>
+<div class="label">Frequency and size</div>
+<h1>How can you win 999 times in 1,000 and still lose money?</h1>
+<p class="note">Use the mean from Lesson 6 to compare how often you win with how much each result is worth.</p>
+<p class="lead">You win one coin on 999 tickets out of a thousand. The remaining ticket costs you 10,000 coins. Would you agree to draw one at random?</p>
+</header>
+<p>Suppose each ticket is equally likely. Imagine collecting the result of every ticket once. The winning tickets bring in 999 coins. The remaining ticket takes away 10,000. Together they lose 9,001 coins.</p>
+<p>Divide the total by 1,000. The <strong>expected value</strong> is the average payoff with each possible result weighted by its chance of happening.</p>
+<p class="math">(999 × 1 − 10,000) ÷ 1,000 = −9.001 coins per draw</p>
+<p>Taleb gives this example in dollars. The most likely outcome of a single draw is a gain of one. No ticket pays exactly −9.001. The average describes the whole set of possibilities. It tells us something the win rate leaves out.</p>
+<div class="read"><p><strong>Read with a question in mind.</strong> Locate each contribution in table 6.1. Which row would dominate a list of wins, and which dominates the total payoff?</p><small>Fooled by Randomness · Ch. 6, table 6.1, pp. 197–198</small></div>
+<h2>Change the size of the loss</h2>
+<p>Keep the 999 winning tickets. If the last ticket costs 999 coins, the gains exactly cover it. Any smaller loss gives a positive average under these rules. The chance of winning is identical in every version.</p>
+<aside aria-label="Interactive example"><h2>Find the break-even point</h2><p>Each winning ticket still pays one coin. Change the amount lost on the one losing ticket. Use the arrow keys for steps of one coin.</p><label for="x">Loss in coins <strong style="display:inline-block;background:var(--paper);padding:0 .5em;border-radius:4px" id="val">10000</strong></label><input id="x" type="range" min="0" max="10000" step="1" value="10000"><output for="x" id="out" aria-live="polite"></output><button type="button" id="reset">Reset example</button><p class="note">The break-even loss is 999 coins. At 500, the average gain is 0.499 coins. No change in the odds was needed.</p></aside><script>{const x=document.getElementById('x'), out=document.getElementById('out'),val=document.getElementById('val');const bar=(pct,bad=false)=>'<div aria-hidden="true" class="meter'+(bad?' loss':'')+'"><span style="width:'+Math.max(0,Math.min(100,pct))+'%"></span></div>';function draw(){const v=Number(x.value);val.textContent=v;let net=999-v;out.innerHTML='Total across 1,000 tickets · '+net.toLocaleString('en-US')+' coins<br>Expected value · '+(net/1000).toFixed(3)+' coins per draw<br>'+(net===0?'Break-even':net>0?'Positive average':'Negative average');}x.addEventListener('input',draw);document.getElementById('reset').onclick=()=>{x.value=x.defaultValue;draw()};draw()}</script>
+<h2>When the ticket counts are unknown</h2>
+<p>Mira can earn 50 coins for each on-time delivery, but one late arrival could cost 2,000. She has no trustworthy estimate of the chance of delay. She can still calculate that it takes 40 successful deliveries to cover one penalty.</p>
+<p>What if a single penalty would close the shop? A positive average across many deliveries would be small comfort if she could never make the next one. We’ll return to that distinction in Lesson 16.</p>
+<p>This ticket exercise has known rules. It illustrates uneven consequences. A losing ticket on a published list is a poor example of a Black Swan.</p>
+<section aria-label="Practice"><h2>Try it yourself</h2>
+<p>A game pays four coins on nine equally likely cards and loses 30 on the tenth. Find the average payoff. What loss would bring it to zero?</p>
+<details><summary>Compare your reasoning</summary>
+<p>Nine wins produce 36 coins. Subtract 30 and divide six by ten for an average gain of 0.6 coins. A loss of 36 would cancel the gains. A player with only five coins available still has a separate reason to care about the losing card.</p>
+</details></section>
+<p class="take">Count both the frequency and the size of each outcome. When the odds are unclear, examine what one loss could undo.</p>
+<p>What if doubling the disturbance more than doubles the damage? That gives us a way to look for fragility before disaster strikes.</p>
+</main>
+<footer>
+<nav aria-label="Continue"><a rel="prev" href="lesson-07.html">← Lesson 07</a>
+<a rel="next" href="lesson-09.html">Lesson 09 →</a></nav>
+PDF pages refer to the five-book Random House omnibus. The bakery, practice cases and interactive models are invented for this course.
+</footer>
+</html>

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Incerto · A course in 16 questions</title>
+<style>
+  :root{color-scheme:light dark;--paper:#faf8f1;--ink:#202c2b;--soft:#52605c;--accent:#00665a;--rust:#9c4126;--rule:#cdcfc3;--wash:#e6efe8}
+  @media(prefers-color-scheme:dark){:root{--paper:#15201f;--ink:#f3f2e7;--soft:#bfcbc5;--accent:#89dac3;--rust:#ffb290;--rule:#40504a;--wash:#203632}}
+  *{box-sizing:border-box}
+  body{margin:0 auto;background:var(--paper);color:var(--ink);font:1.04rem/1.55 system-ui,sans-serif;max-width:49rem;padding:clamp(1.1rem,5vw,3rem)}
+  h1,h2,h3,.lead{font-family:Georgia,serif;font-weight:normal;line-height:1.15;text-wrap:pretty}
+  h1{font-size:clamp(4rem,14vw,6.5rem);margin:.3rem 0;letter-spacing:-.055em}
+  h2{font-size:clamp(1.8rem,5vw,2.35rem);margin:.5rem 0 1.3rem}
+  h3{font-size:1.35rem;font-weight:bold;line-height:1.3;margin:0}
+  .lead{font-size:clamp(1.5rem,4vw,2rem);line-height:1.24;margin:.7rem 0 1.2rem}
+  .label{font-size:.78rem;font-weight:700;color:var(--rust);text-transform:uppercase;letter-spacing:.12em}
+  a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+  a:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  p{margin:.6rem 0}
+  nav{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;border-block:1px solid var(--rule);padding:.9rem 0;margin:1.6rem 0 1rem;font-size:.93rem}
+  section{margin:2.7rem 0;scroll-margin-top:1rem}
+  ol{list-style:none;padding:0}
+  li{position:relative;padding:1.25rem 0 1.25rem 2.7rem;border-top:1px solid var(--rule)}
+  li:before{content:attr(data-n);position:absolute;left:0;top:1.26rem;font:italic 1.35rem Georgia,serif;color:var(--rust)}
+  li p{margin:.4rem 0}
+  small,footer,.note{font-size:.9rem;color:var(--soft)}
+  small{display:block;line-height:1.7}
+  aside{padding:1.35rem;background:var(--wash);border-left:4px solid var(--accent)}
+  aside h2{font-size:1.7rem;margin:0 0 .7rem}
+  footer{margin:2rem 0}
+  @media(max-width:450px){li{padding-left:2rem} h3{font-size:1.22rem}nav{column-gap:1rem}}
+  @media print{li,aside{break-inside:avoid}h2,.label{break-after:avoid}nav{display:none}}
+  .start{margin:1.5rem 0}.start a{display:inline-block;padding:.7rem 1rem;background:var(--accent);color:var(--paper);border-radius:4px;font-weight:600;text-decoration:none}
+  h3 a{text-decoration:none}h3 a:hover,.start a:hover{text-decoration:underline}
+  li{scroll-margin-top:1rem}li .topic{font-size:.78rem;display:block;margin:0 0 .3rem;color:var(--rust);font-weight:650}
+</style>
+<main id="top">
+<header>
+  <div class="label">A course in 16 questions · Nassim Nicholas Taleb</div>
+  <h1>Incerto</h1>
+  <p class="lead">How do you make a good decision when the future can surprise you?</p>
+  <p>Imagine a baker who sells out every Saturday. Should she sign a five-year lease on a bigger shop? We’ll return to this invented case as we learn what success tells her, what a bad month could cost, and how she might test demand before committing.</p>
+  <p>Taleb describes how the books grew out of one another in <a href="../../Incerto.pdf#page=1914"><cite>Skin in the Game</cite>, p. 1914</a>. We’ll follow that thread and use the short sayings in <cite>The Bed of Procrustes</cite> to question our conclusions.</p>
+  <p class="start"><a href="lesson-01.html">Start Lesson 1 · Luck and skill →</a></p>
+  <nav aria-label="Course outline"><a href="#evidence">I. Evidence</a><a href="#surprise">II. Surprise</a><a href="#response">III. Response</a><a href="#stakes">IV. Consequences</a><a href="#practice">Final task</a></nav>
+  <p class="note">Choose a lesson title to begin. You’ll need only everyday arithmetic. Each lesson builds on the previous one. Try the practice question before opening the solution. Reading links use PDF page numbers in your Random House ebook omnibus.</p>
+</header>
+<section id="evidence">
+  <div class="label">Part I · Fooled by Randomness</div>
+  <h2>What does success actually tell us?</h2>
+  <ol>
+    <li data-n="01" id="lesson-01"><span class="topic">Luck and skill</span><h3><a href="lesson-01.html">Was the baker skilled, lucky, or both?</a></h3>
+      <p>Imagine two other ways the same decision could have turned out. Judge the choice using what the baker knew at the time.</p>
+      <small><a href="../../Incerto.pdf#page=85">Fooled by Randomness · Ch. 2, pp. 85–87</a></small></li>
+    <li data-n="02" id="lesson-02"><span class="topic">Survivorship bias</span><h3><a href="lesson-02.html">Whose story is missing?</a></h3>
+      <p>Spot survivorship bias by asking how many shops followed the same advice and closed. Identify the comparison you would need to judge the advice.</p>
+      <small><a href="../../Incerto.pdf#page=252">Fooled by Randomness · Ch. 8, p. 252</a> · <a href="../../Incerto.pdf#page=656">The Black Swan · Ch. 8, pp. 656–657</a></small></li>
+    <li data-n="03" id="lesson-03"><span class="topic">The narrative fallacy</span><h3><a href="lesson-03.html">Why does a good story feel like proof?</a></h3>
+      <p>Write two explanations for the same sales figures. Pick one observation that could help you tell the explanations apart.</p>
+      <small><a href="../../Incerto.pdf#page=611">The Black Swan · Ch. 6, pp. 611–612</a></small></li>
+    <li data-n="04" id="lesson-04"><span class="topic">The bed of Procrustes</span><h3><a href="lesson-04.html">When does a measure change what we do?</a></h3>
+      <p>Use the myth of Procrustes to spot a backwards fix. A shop can guarantee that it sells out by baking too little. What should it measure instead?</p>
+      <small><a href="../../Incerto.pdf#page=1118">The Bed of Procrustes · Procrustes, pp. 1118–1120</a></small></li>
+  </ol>
+</section>
+<section id="surprise">
+  <div class="label">Part II · The Black Swan</div>
+  <h2>Where can experience mislead us?</h2>
+  <ol start="5">
+    <li data-n="05" id="lesson-05"><span class="topic">The problem of induction</span><h3><a href="lesson-05.html">What can a thousand quiet days prove?</a></h3>
+      <p>Compare Taleb’s well-fed turkey with the person feeding it. Explain why the same routine can give them different expectations about tomorrow.</p>
+      <small><a href="../../Incerto.pdf#page=583">The Black Swan · Ch. 4, pp. 583–585</a></small></li>
+    <li data-n="06" id="lesson-06"><span class="topic">Mediocristan and Extremistan</span><h3><a href="lesson-06.html">Can one observation change the whole picture?</a></h3>
+      <p>Add one person to a crowd and compare the effects on average height and average wealth. Use the contrast to explain Taleb’s two imaginary countries, Mediocristan and Extremistan.</p>
+      <small><a href="../../Incerto.pdf#page=573">The Black Swan · Ch. 3, pp. 573–575</a></small></li>
+    <li data-n="07" id="lesson-07"><span class="topic">Black Swans and hindsight</span><h3><a href="lesson-07.html">What makes a surprise a Black Swan?</a></h3>
+      <p>Test a case against Taleb’s three features. Was the event outside someone’s expectations? Did it have an enormous impact? Did it seem predictable in hindsight?</p>
+      <small><a href="../../Incerto.pdf#page=521">The Black Swan · Prologue, pp. 521–522</a></small></li>
+    <li data-n="08" id="lesson-08"><span class="topic">Frequency and size</span><h3><a href="lesson-08.html">How can you win 999 times in 1,000 and still lose money?</a></h3>
+      <p>Calculate how the size of a rare loss changes the average payoff. Then explain what you could still judge if nobody knew the exact odds.</p>
+      <small><a href="../../Incerto.pdf#page=197">Fooled by Randomness · Ch. 6, table 6.1, pp. 197–198</a></small></li>
+  </ol>
+</section>
+<section id="response">
+  <div class="label">Part III · Antifragile</div>
+  <h2>How can we prepare for surprises?</h2>
+  <ol start="9">
+    <li data-n="09" id="lesson-09"><span class="topic">Fragile, robust and antifragile</span><h3><a href="lesson-09.html">What breaks, what holds steady, and what improves?</a></h3>
+      <p>Distinguish fragile, robust and antifragile responses. Compare one big shock with several small ones of the same total size. Find the point where the shop starts losing orders.</p>
+      <small><a href="../../Incerto.pdf#page=1254">Antifragile · Prologue, pp. 1254–1255</a> · <a href="../../Incerto.pdf#page=1555">Ch. 18, p. 1555</a></small></li>
+    <li data-n="10" id="lesson-10"><span class="topic">Via negativa and unintended harm</span><h3><a href="lesson-10.html">Could the fix make things worse?</a></h3>
+      <p>Trace an unintended cost of a well-meant intervention. Try <i>via negativa</i>, Taleb’s approach of removing a source of harm, and name a case where removal would be insufficient.</p>
+      <small><a href="../../Incerto.pdf#page=1381">Antifragile · Ch. 7, p. 1381</a> · <a href="../../Incerto.pdf#page=1593">Book VI, p. 1593</a></small></li>
+    <li data-n="11" id="lesson-11"><span class="topic">The Lindy effect</span><h3><a href="lesson-11.html">When is age evidence of staying power?</a></h3>
+      <p>Compare a worn cookbook with the recipes inside it. Explain when Taleb’s Lindy effect might apply and why longevity alone cannot establish quality.</p>
+      <small><a href="../../Incerto.pdf#page=1609">Antifragile · Ch. 20, pp. 1609–1612</a></small></li>
+    <li data-n="12" id="lesson-12"><span class="topic">Optionality and experimentation</span><h3><a href="lesson-12.html">What is the freedom to change your mind worth?</a></h3>
+      <p>Use the story of Thales and the olive presses to design a small experiment. Work out what it costs to keep the choice to expand or walk away.</p>
+      <small><a href="../../Incerto.pdf#page=1449">Antifragile · Ch. 12, p. 1449</a></small></li>
+  </ol>
+</section>
+<section id="stakes">
+  <div class="label">Part IV · Antifragile and Skin in the Game</div>
+  <h2>Who can afford to be wrong?</h2>
+  <ol start="13">
+    <li data-n="13" id="lesson-13"><span class="topic">Stoicism and the barbell strategy</span><h3><a href="lesson-13.html">What should you protect before taking a chance?</a></h3>
+      <p>Explore how Seneca prepared himself for loss. Apply Taleb’s barbell strategy by separating what the baker must protect from experiments she can afford to lose.</p>
+      <small><a href="../../Incerto.pdf#page=1428">Antifragile · Ch. 10, p. 1428</a> · <a href="../../Incerto.pdf#page=1435">Ch. 11, p. 1435</a> · <a href="../../Incerto.pdf#page=1140">The Bed of Procrustes · p. 1140</a></small></li>
+    <li data-n="14" id="lesson-14"><span class="topic">Skin in the game</span><h3><a href="lesson-14.html">Who gets paid if the plan works? Who pays if it fails?</a></h3>
+      <p>Map the rewards and losses for the baker, a leasing agent and the staff. Explain what having skin in the game would change about the agent’s advice.</p>
+      <small><a href="../../Incerto.pdf#page=1674">Antifragile · Ch. 23, p. 1674</a> · <a href="../../Incerto.pdf#page=1914">Skin in the Game · Prologue, p. 1914</a></small></li>
+    <li data-n="15" id="lesson-15"><span class="topic">The minority rule</span><h3><a href="lesson-15.html">How can a few people decide what everyone gets?</a></h3>
+      <p>Use a shared menu to show how a firm requirement can outweigh many flexible preferences. Change the cost of offering two menus and test whether Taleb’s minority rule still holds.</p>
+      <small><a href="../../Incerto.pdf#page=1944">Skin in the Game · Ch. 2, pp. 1944–1946</a></small></li>
+    <li data-n="16" id="lesson-16"><span class="topic">Ergodicity and the risk of ruin</span><h3><a href="lesson-16.html">Why does it matter who takes the risk a hundred times?</a></h3>
+      <p>Compare a hundred people taking one risk each with one person taking it repeatedly. Find the loss that would end all future attempts, and explain why it changes what counts as a rational choice.</p>
+      <small><a href="../../Incerto.pdf#page=2104">Skin in the Game · Ch. 18, pp. 2104–2105</a> · <a href="../../Incerto.pdf#page=2115">Ch. 19, pp. 2115–2117</a></small></li>
+  </ol>
+</section>
+<aside id="practice">
+  <h2><a href="final-task.html">Final task · Should the baker sign? →</a></h2>
+  <p>Compare a five-year lease with a trial in a rented kitchen. Write a short recommendation that names the missing evidence, the loss the shop could never recover from, and who would bear it. Say what would change your mind.</p>
+  <p>Then apply your reasoning to a different choice, such as leaving a job for a new venture. Identify one place where the bakery comparison breaks down.</p>
+</aside>
+<footer>
+  <p>We focus on the main arguments across the five books. We test Taleb’s claims against examples and counterexamples. The mathematical appendices and individual historical, political and religious examples are outside the core sequence.</p>
+  <p><a href="#top">Back to the top</a> · <a href="../../Incerto.pdf#page=2">Open the five-book collection</a></p>
+</footer>
+</main>
+</html>

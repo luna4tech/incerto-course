@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>03 · The narrative fallacy | Incerto</title>
+<style>
+
+  :root{color-scheme:light dark;--paper:#faf8f1;--ink:#202c2b;--soft:#52605c;--accent:#00665a;--rust:#9c4126;--rule:#cdcfc3;--wash:#e6efe8}
+  @media(prefers-color-scheme:dark){:root{--paper:#15201f;--ink:#f3f2e7;--soft:#bfcbc5;--accent:#89dac3;--rust:#ffb290;--rule:#40504a;--wash:#203632}}
+  *{box-sizing:border-box}
+  body{margin:0 auto;background:var(--paper);color:var(--ink);font:1.04rem/1.55 system-ui,sans-serif;max-width:49rem;padding:clamp(1.1rem,5vw,3rem)}
+  h1,h2,h3,.lead{font-family:Georgia,serif;font-weight:normal;line-height:1.15;text-wrap:pretty}
+  h1{font-size:clamp(4rem,14vw,6.5rem);margin:.3rem 0;letter-spacing:-.055em}
+  h2{font-size:clamp(1.8rem,5vw,2.35rem);margin:.5rem 0 1.3rem}
+  h3{font-size:1.35rem;font-weight:bold;line-height:1.3;margin:0}
+  .lead{font-size:clamp(1.5rem,4vw,2rem);line-height:1.24;margin:.7rem 0 1.2rem}
+  .label{font-size:.78rem;font-weight:700;color:var(--rust);text-transform:uppercase;letter-spacing:.12em}
+  a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+  a:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  p{margin:.6rem 0}
+  nav{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;border-block:1px solid var(--rule);padding:.9rem 0;margin:1.6rem 0 1rem;font-size:.93rem}
+
+  body{line-height:1.65;max-width:48rem;padding-top:1rem}
+  nav{justify-content:space-between;align-items:center;margin:.5rem 0 2.3rem}
+  nav a{font-weight:600}
+  h1{font-size:clamp(2rem,6.3vw,3.2rem);letter-spacing:-.03em;margin:.6rem 0 1rem}
+  .lead{font-size:clamp(1.3rem,4.2vw,1.68rem);line-height:1.4}
+  h2{font-size:1.7rem;line-height:1.25;margin:1.8rem 0 .55rem}
+  p{margin:.8rem 0}
+  .note,footer,small{font-size:.92rem;color:var(--soft)}
+  .read{border-block:1px solid var(--rule);padding:1rem 0;margin:1.5rem 0}
+  .read p{margin:0 0 .4rem}
+  .take{border-left:3px solid var(--rust);padding-left:1rem;font:1.28rem/1.45 Georgia,serif;margin:1.8rem 0}
+  section,aside{padding:clamp(1rem,4vw,1.55rem);background:var(--wash);margin:1.7rem 0}
+  section h2,aside h2{margin-top:0}
+  section p:last-child,aside p:last-child{margin-bottom:0}
+  summary,button{font:600 1rem/1.5 system-ui,sans-serif;cursor:pointer;color:var(--accent)}
+  summary{padding:.6rem 0}
+  details{border-top:1px solid var(--rule)}
+  :focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  table{width:100%;font-size:.94rem;border-collapse:collapse;margin:1rem 0;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:.5rem .32rem;border-bottom:1px solid var(--rule);vertical-align:top;overflow-wrap:normal}
+  th{font-weight:600}
+  .math{font-variant-numeric:tabular-nums;font-weight:600;margin:1rem 0;color:var(--accent)}
+  button{background:var(--paper);border:1px solid var(--accent);padding:.4rem .8rem;border-radius:4px}
+  input[type=range]{width:100%;accent-color:var(--accent);margin:1rem 0;cursor:pointer}
+  .meter{height:.7rem;overflow:hidden;background:var(--rule);margin:.4rem 0 1rem}
+  .meter span{display:block;background:var(--accent);height:100%}
+  .meter.loss span{background:var(--rust)}
+  output{display:block;margin-bottom:.8rem;font-variant-numeric:tabular-nums}
+  footer{margin-top:2rem}
+  footer nav{margin:1rem 0}
+  @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
+  @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+</style>
+<main>
+<nav aria-label="Course"><a href="index.html#lesson-03">Incerto · All lessons</a><span>Evidence · 03 / 16</span></nav>
+<header>
+<div class="label">The narrative fallacy</div>
+<h1>Why does a good story feel like proof?</h1>
+<p class="note">After checking who is missing, separate what you observed from what you inferred.</p>
+<p class="lead">Mira changed her sign on Friday. Saturday sales rose from 80 to 120 loaves. How much of the increase belongs to the sign?</p>
+</header>
+<p>“The bright sign caught people’s attention” is a satisfying answer. You can picture the pedestrians slowing down. But the sales figures contain no record of anyone looking at a sign.</p>
+<p>Taleb describes a conversation with a professor who admires his warning about interpreting coincidences. Moments later the professor confidently explains Taleb’s own thinking through his cultural background. The explanation might be true. How could the professor tell?</p>
+<p>Taleb calls this the <strong>narrative fallacy</strong>. A story connects separate details, making them easier to remember. We can mistake that ease for evidence that the connection is real.</p>
+<div class="read"><p><strong>Read with a question in mind.</strong> Which detail about Taleb becomes the professor’s explanation? What observation could have made the professor reconsider?</p><small><a href="../../Incerto.pdf#page=611">The Black Swan · Ch. 6, pp. 611–612</a></small></div>
+<h2>Make the stories disagree</h2>
+<p>Suppose a weekend market also opened across the street. One account says the sign persuaded a higher fraction of passers-by to buy. Another says the market brought more people past the same door. Assume each buyer purchases one loaf.</p>
+<table><thead><tr><th>Possible Saturday</th><th>Passers-by</th><th>Share buying</th><th>Loaves</th></tr></thead><tbody><tr><th>Before</th><td>400</td><td>20%</td><td>80</td></tr><tr><th>More buyers per 100</th><td>400</td><td>30%</td><td>120</td></tr><tr><th>More foot traffic</th><td>600</td><td>20%</td><td>120</td></tr></tbody></table>
+<p>The two possible Saturdays end with 120 sales. Counting pedestrians gives us a way to distinguish the two routes. What would you conclude if a counter recorded 600?</p>
+<p>That would explain the extra sales without requiring a change in the fraction buying. The sign might still help. Perhaps the market brought people who normally buy less bread, and the sign persuaded some of them. Several causes can operate together.</p>
+<h2>Give an explanation a chance to fail</h2>
+<p>Mira could switch between signs on randomly chosen, comparable market mornings, count passers-by and keep prices and stock the same. She should decide beforehand what she expects to see. A pattern across many mornings would carry more weight than one striking Saturday. If the bread runs out early, she should flag that morning because sales then stop tracking demand.</p>
+<section aria-label="Practice"><h2>Try it yourself</h2>
+<p>A team starts holding shorter meetings. More tasks get finished that month. Give a rival explanation and a measurement that would help separate the two.</p>
+<details><summary>Compare your reasoning</summary>
+<p>Perhaps the tasks became smaller. Compare completion times for similar tasks before and after the change, and track time spent in meetings. If only the mix of tasks changed, the case for shorter meetings as the cause weakens. Other changes in staffing or deadlines could still matter.</p>
+</details></section>
+<p class="take">A useful explanation tells you what to look for that a rival explanation would struggle to explain.</p>
+<p>The team might even split tasks into tiny pieces to raise its count. What happens when the measure becomes the goal?</p>
+</main>
+<footer>
+<nav aria-label="Continue"><a rel="prev" href="lesson-02.html">← Lesson 02</a>
+<a rel="next" href="lesson-04.html">Lesson 04 →</a></nav>
+PDF pages refer to the five-book Random House omnibus. The bakery, practice cases and interactive models are invented for this course.
+</footer>
+</html>

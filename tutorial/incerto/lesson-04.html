@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>04 · The bed of Procrustes | Incerto</title>
+<style>
+
+  :root{color-scheme:light dark;--paper:#faf8f1;--ink:#202c2b;--soft:#52605c;--accent:#00665a;--rust:#9c4126;--rule:#cdcfc3;--wash:#e6efe8}
+  @media(prefers-color-scheme:dark){:root{--paper:#15201f;--ink:#f3f2e7;--soft:#bfcbc5;--accent:#89dac3;--rust:#ffb290;--rule:#40504a;--wash:#203632}}
+  *{box-sizing:border-box}
+  body{margin:0 auto;background:var(--paper);color:var(--ink);font:1.04rem/1.55 system-ui,sans-serif;max-width:49rem;padding:clamp(1.1rem,5vw,3rem)}
+  h1,h2,h3,.lead{font-family:Georgia,serif;font-weight:normal;line-height:1.15;text-wrap:pretty}
+  h1{font-size:clamp(4rem,14vw,6.5rem);margin:.3rem 0;letter-spacing:-.055em}
+  h2{font-size:clamp(1.8rem,5vw,2.35rem);margin:.5rem 0 1.3rem}
+  h3{font-size:1.35rem;font-weight:bold;line-height:1.3;margin:0}
+  .lead{font-size:clamp(1.5rem,4vw,2rem);line-height:1.24;margin:.7rem 0 1.2rem}
+  .label{font-size:.78rem;font-weight:700;color:var(--rust);text-transform:uppercase;letter-spacing:.12em}
+  a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+  a:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  p{margin:.6rem 0}
+  nav{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;border-block:1px solid var(--rule);padding:.9rem 0;margin:1.6rem 0 1rem;font-size:.93rem}
+
+  body{line-height:1.65;max-width:48rem;padding-top:1rem}
+  nav{justify-content:space-between;align-items:center;margin:.5rem 0 2.3rem}
+  nav a{font-weight:600}
+  h1{font-size:clamp(2rem,6.3vw,3.2rem);letter-spacing:-.03em;margin:.6rem 0 1rem}
+  .lead{font-size:clamp(1.3rem,4.2vw,1.68rem);line-height:1.4}
+  h2{font-size:1.7rem;line-height:1.25;margin:1.8rem 0 .55rem}
+  p{margin:.8rem 0}
+  .note,footer,small{font-size:.92rem;color:var(--soft)}
+  .read{border-block:1px solid var(--rule);padding:1rem 0;margin:1.5rem 0}
+  .read p{margin:0 0 .4rem}
+  .take{border-left:3px solid var(--rust);padding-left:1rem;font:1.28rem/1.45 Georgia,serif;margin:1.8rem 0}
+  section,aside{padding:clamp(1rem,4vw,1.55rem);background:var(--wash);margin:1.7rem 0}
+  section h2,aside h2{margin-top:0}
+  section p:last-child,aside p:last-child{margin-bottom:0}
+  summary,button{font:600 1rem/1.5 system-ui,sans-serif;cursor:pointer;color:var(--accent)}
+  summary{padding:.6rem 0}
+  details{border-top:1px solid var(--rule)}
+  :focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  table{width:100%;font-size:.94rem;border-collapse:collapse;margin:1rem 0;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:.5rem .32rem;border-bottom:1px solid var(--rule);vertical-align:top;overflow-wrap:normal}
+  th{font-weight:600}
+  .math{font-variant-numeric:tabular-nums;font-weight:600;margin:1rem 0;color:var(--accent)}
+  button{background:var(--paper);border:1px solid var(--accent);padding:.4rem .8rem;border-radius:4px}
+  input[type=range]{width:100%;accent-color:var(--accent);margin:1rem 0;cursor:pointer}
+  .meter{height:.7rem;overflow:hidden;background:var(--rule);margin:.4rem 0 1rem}
+  .meter span{display:block;background:var(--accent);height:100%}
+  .meter.loss span{background:var(--rust)}
+  output{display:block;margin-bottom:.8rem;font-variant-numeric:tabular-nums}
+  footer{margin-top:2rem}
+  footer nav{margin:1rem 0}
+  @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
+  @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+</style>
+<main>
+<nav aria-label="Course"><a href="index.html#lesson-04">Incerto · All lessons</a><span>Evidence · 04 / 16</span></nav>
+<header>
+<div class="label">The bed of Procrustes</div>
+<h1>When does a measure change what we do?</h1>
+<p class="note">Use the difference between an observation and its interpretation to spot a rule that distorts behaviour.</p>
+<p class="lead">A shop manager asks Mira to aim for zero leftovers. Mira could reach that target tomorrow by baking just one loaf. What would happen to the business?</p>
+</header>
+<p>In the Greek story Taleb retells, Procrustes has a bed for his guests. When a traveller does not fit, he changes the traveller’s body. The bed stays exactly as it is.</p>
+<p>The disturbing part of the metaphor is the direction of the adjustment. We invent categories and measurements to help us understand a situation. Sometimes we become so attached to the categories that we start changing the situation to preserve them.</p>
+<p>An <strong>aphorism</strong> is a short, pointed observation. Taleb uses aphorisms throughout this book. Try the short passage about birds on <a href="../../Incerto.pdf#page=1196">p. 1196</a>. If an expert describes a skill, what might someone who practises it every day notice that the expert missed?</p>
+<div class="read"><p><strong>Read with a question in mind.</strong> Read the footnote on p. 1119. In Mira’s bakery, what corresponds to the bed, and what gets cut to fit it?</p><small><a href="../../Incerto.pdf#page=1118">The Bed of Procrustes · Procrustes, pp. 1118–1120</a></small></div>
+<h2>The perfect score</h2>
+<p>Suppose 100 customers want one loaf each. A loaf costs two coins to make and sells for five. Leftovers have no resale value. Leave rent and wages fixed so we can compare the batches.</p>
+<table><thead><tr><th>Baked</th><th>Sold</th><th>Left over</th><th>Sales less baking cost</th></tr></thead><tbody><tr><td>60</td><td>60</td><td>0</td><td>300 − 120 = 180</td></tr><tr><td>110</td><td>100</td><td>10</td><td>500 − 220 = 280</td></tr></tbody></table>
+<p>The first batch has the perfect score. It also leaves 40 people without bread and earns 100 fewer coins after baking costs. Mira can look efficient by making the shortage invisible.</p>
+<p>What if demand falls to 60? Now both batches sell 60 loaves. The larger batch leaves just 80 coins after baking costs. Waste matters. The mistake was making waste the only thing that mattered.</p>
+<h2>Which variable can move?</h2>
+<p>If the aim is to serve customers while keeping the shop viable, Mira could record leftovers alongside requests she could not fill and what she earned after costs. She can adjust tomorrow’s batch. A separate question is whether the scoring rule deserves to survive.</p>
+<p>Some constraints really are fixed. If the oven holds 60 loaves, changing a score cannot create space. Distinguish a physical limit from a rule someone chose.</p>
+<section aria-label="Practice"><h2>Try it yourself</h2>
+<p>A support team is rewarded for closing tickets in a day. It starts closing unresolved tickets and asking customers to open new ones. Identify the bed and propose a check.</p>
+<details><summary>Compare your reasoning</summary>
+<p>The one-day target is the bed. The team reshapes a single customer problem into several tickets. Track time until the customer confirms resolution, link reopened cases and sample unresolved complaints. Keep response time too, since a prompt first reply can still matter.</p>
+</details></section>
+<p class="take">When a score improves, ask what had to shrink, disappear or change its name to make that happen.</p>
+<p>Suppose Mira gets the measures right. Can a long run of accurate records tell her what tomorrow will bring?</p>
+</main>
+<footer>
+<nav aria-label="Continue"><a rel="prev" href="lesson-03.html">← Lesson 03</a>
+<a rel="next" href="lesson-05.html">Lesson 05 →</a></nav>
+PDF pages refer to the five-book Random House omnibus. The bakery, practice cases and interactive models are invented for this course.
+</footer>
+</html>

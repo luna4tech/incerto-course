@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>16 · Ergodicity and the risk of ruin | Incerto</title>
+<style>
+
+  :root{color-scheme:light dark;--paper:#faf8f1;--ink:#202c2b;--soft:#52605c;--accent:#00665a;--rust:#9c4126;--rule:#cdcfc3;--wash:#e6efe8}
+  @media(prefers-color-scheme:dark){:root{--paper:#15201f;--ink:#f3f2e7;--soft:#bfcbc5;--accent:#89dac3;--rust:#ffb290;--rule:#40504a;--wash:#203632}}
+  *{box-sizing:border-box}
+  body{margin:0 auto;background:var(--paper);color:var(--ink);font:1.04rem/1.55 system-ui,sans-serif;max-width:49rem;padding:clamp(1.1rem,5vw,3rem)}
+  h1,h2,h3,.lead{font-family:Georgia,serif;font-weight:normal;line-height:1.15;text-wrap:pretty}
+  h1{font-size:clamp(4rem,14vw,6.5rem);margin:.3rem 0;letter-spacing:-.055em}
+  h2{font-size:clamp(1.8rem,5vw,2.35rem);margin:.5rem 0 1.3rem}
+  h3{font-size:1.35rem;font-weight:bold;line-height:1.3;margin:0}
+  .lead{font-size:clamp(1.5rem,4vw,2rem);line-height:1.24;margin:.7rem 0 1.2rem}
+  .label{font-size:.78rem;font-weight:700;color:var(--rust);text-transform:uppercase;letter-spacing:.12em}
+  a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+  a:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  p{margin:.6rem 0}
+  nav{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;border-block:1px solid var(--rule);padding:.9rem 0;margin:1.6rem 0 1rem;font-size:.93rem}
+
+  body{line-height:1.65;max-width:48rem;padding-top:1rem}
+  nav{justify-content:space-between;align-items:center;margin:.5rem 0 2.3rem}
+  nav a{font-weight:600}
+  h1{font-size:clamp(2rem,6.3vw,3.2rem);letter-spacing:-.03em;margin:.6rem 0 1rem}
+  .lead{font-size:clamp(1.3rem,4.2vw,1.68rem);line-height:1.4}
+  h2{font-size:1.7rem;line-height:1.25;margin:1.8rem 0 .55rem}
+  p{margin:.8rem 0}
+  .note,footer,small{font-size:.92rem;color:var(--soft)}
+  .read{border-block:1px solid var(--rule);padding:1rem 0;margin:1.5rem 0}
+  .read p{margin:0 0 .4rem}
+  .take{border-left:3px solid var(--rust);padding-left:1rem;font:1.28rem/1.45 Georgia,serif;margin:1.8rem 0}
+  section,aside{padding:clamp(1rem,4vw,1.55rem);background:var(--wash);margin:1.7rem 0}
+  section h2,aside h2{margin-top:0}
+  section p:last-child,aside p:last-child{margin-bottom:0}
+  summary,button{font:600 1rem/1.5 system-ui,sans-serif;cursor:pointer;color:var(--accent)}
+  summary{padding:.6rem 0}
+  details{border-top:1px solid var(--rule)}
+  :focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  table{width:100%;font-size:.94rem;border-collapse:collapse;margin:1rem 0;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:.5rem .32rem;border-bottom:1px solid var(--rule);vertical-align:top;overflow-wrap:anywhere}
+  th{font-weight:600}
+  .math{font-variant-numeric:tabular-nums;font-weight:600;margin:1rem 0;color:var(--accent)}
+  button{background:var(--paper);border:1px solid var(--accent);padding:.4rem .8rem;border-radius:4px}
+  input[type=range]{width:100%;accent-color:var(--accent);margin:1rem 0;cursor:pointer}
+  .meter{height:.7rem;overflow:hidden;background:var(--rule);margin:.4rem 0 1rem}
+  .meter span{display:block;background:var(--accent);height:100%}
+  .meter.loss span{background:var(--rust)}
+  output{display:block;margin-bottom:.8rem;font-variant-numeric:tabular-nums}
+  footer{margin-top:2rem}
+  footer nav{margin:1rem 0}
+  @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
+  @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+</style>
+<main>
+<nav aria-label="Course"><a href="index.html#lesson-16">Incerto · All lessons</a><span>Consequences · 16 / 16</span></nav>
+<header>
+<div class="label">Ergodicity and the risk of ruin</div>
+<h1>Why does it matter who takes the risk a hundred times?</h1>
+<p class="note">Bring together the averages from Lesson 8 and the protected commitments from Lesson 13 to evaluate repeated risk.</p>
+<p class="lead">A hundred people each try a game once. One person plans to play it a hundred times. Each round has a 1% chance of permanently ending that player’s game. Are the two plans equally reassuring?</p>
+</header>
+<p>Suppose player 28 is eliminated in the group. Player 29 can still take a turn. If you are playing alone and are eliminated on round 28, you never get round 29. Taleb makes this distinction with a casino in <cite>Skin in the Game</cite>.</p>
+<p>An <strong>ensemble average</strong> combines many participants at a given stage. A <strong>time average</strong> follows one participant over many stages. For the quantity we care about, <strong>ergodicity</strong> asks whether following one typical path for long enough reproduces the corresponding average across the system.</p>
+<p>Taleb focuses on <strong>ruin</strong>, an irreversible loss that prevents another attempt. A group can keep producing new winners even while a particular person has permanently dropped out.</p>
+<div class="read"><p><strong>Read with a question in mind.</strong> Look at Figure 5 on pp. 2115–2116 and the next page. What precisely prevents the same player from reaching the next round?</p><small><a href="../../Incerto.pdf#page=2104">Skin in the Game · Ch. 18, pp. 2104–2105</a> · <a href="../../Incerto.pdf#page=2115">Ch. 19, pp. 2115–2117</a></small></div>
+<h2>Follow a single player</h2>
+<p>Our classroom game uses invented odds. Each round you reach has the same independent 1% elimination chance. You survive one round with probability 99%, written 0.99. To survive two you must clear the first and then the second. That leaves 99% of the original 99%, or 98.01%.</p>
+<p>For 100 rounds, multiply 0.99 by itself 100 times. About 36.6% of players would make it through. The rest, about 63.4%, would be eliminated at least once and stop.</p>
+<aside aria-label="Interactive example"><h2>How long is the run?</h2><p>Assume the chance on every round you reach stays at 1%. The bars show exact model probabilities rounded to one decimal place.</p><label for="x">Planned rounds <strong style="display:inline-block;background:var(--paper);padding:0 .5em;border-radius:4px" id="val">100</strong></label><input id="x" type="range" min="1" max="500" step="1" value="100"><output for="x" id="out" aria-live="polite"></output><button type="button" id="reset">Reset example</button><p class="note">At one round, elimination is 1%. By 100 rounds it is about 63.4%. The model allows no restart. These numbers would change if experience reduced the chance each round.</p></aside><script>{const x=document.getElementById('x'), out=document.getElementById('out'),val=document.getElementById('val');const bar=(pct,bad=false)=>'<div aria-hidden="true" class="meter'+(bad?' loss':'')+'"><span style="width:'+Math.max(0,Math.min(100,pct))+'%"></span></div>';function draw(){const v=Number(x.value);val.textContent=v;let s=100*Math.pow(.99,v);out.innerHTML='Finish all rounds · '+s.toFixed(1)+'%'+bar(s)+'Eliminated before finishing · '+(100-s).toFixed(1)+'%'+bar(100-s,true);}x.addEventListener('input',draw);document.getElementById('reset').onclick=()=>{x.value=x.defaultValue;draw()};draw()}</script>
+<p>Among 100 single attempts the expected number eliminated is one. The probability that at least one of those 100 independent players is eliminated is also about 63.4%. The arithmetic agrees. The difference is who loses future opportunities.</p>
+<h2>One game, two different averages</h2>
+<p>Suppose a different game starts you with 100 points. On each independent round a fair coin decides whether you gain or lose half your current points. After one round the possibilities are 150 and 50, averaging 100.</p><p>After two rounds the four equally likely paths end at 225, 75, 75 and 25. They still average 100. Yet three of the four paths end below the starting value. The single large win pulls up the average, just like the wealthy guest in Lesson 6.</p><p>Follow one player through ten wins and ten losses in any order. Each win multiplies the score by 1.5 and each loss by 0.5. Pair them up and you multiply by 0.75 ten times. Only about 5.63 points remain. The average across all possible twenty-round paths is still 100 because, at every step, the two equally likely next scores average back to the current score.</p>
+<p>This second example shows why the growth of a typical player’s score can differ from the growth of the group mean. The first example illustrates how repeated risks add up. Those calculations help explain Taleb’s concern about <a href="../../Incerto.pdf#page=2119">irreversible losses on p. 2119</a>. A formal test of ergodicity requires specifying the process and the quantity being averaged.</p>
+<section aria-label="Practice"><h2>Try it yourself</h2>
+<p>A designer can lose a contest entry fee and enter again next month. A different contest requires giving up the only rights to a design even if it loses. Which decision calls for a different kind of review?</p>
+<details><summary>Compare your reasoning</summary>
+<p>Losing the rights permanently ends the chance to use that design again under these rules. Evaluate that option before comparing prizes. Repeated fees also deserve a budget because they can exhaust the money needed to enter again. Define what would actually end future attempts for this person.</p>
+</details></section>
+<p class="take">Before trusting a long-run average, ask whether the same person can stay in the game long enough to benefit.</p>
+<p>You now have the pieces for Mira’s decision. Can you recommend a course of action and say what evidence would change your mind?</p>
+</main>
+<footer>
+<nav aria-label="Continue"><a rel="prev" href="lesson-15.html">← Lesson 15</a>
+<a rel="next" href="final-task.html">Final task →</a></nav>
+PDF pages refer to the five-book Random House omnibus. The bakery, practice cases and interactive models are invented for this course.
+</footer>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Should Mira sign? · Incerto final task</title>
+<style>
+
+  :root{color-scheme:light dark;--paper:#faf8f1;--ink:#202c2b;--soft:#52605c;--accent:#00665a;--rust:#9c4126;--rule:#cdcfc3;--wash:#e6efe8}
+  @media(prefers-color-scheme:dark){:root{--paper:#15201f;--ink:#f3f2e7;--soft:#bfcbc5;--accent:#89dac3;--rust:#ffb290;--rule:#40504a;--wash:#203632}}
+  *{box-sizing:border-box}
+  body{margin:0 auto;background:var(--paper);color:var(--ink);font:1.04rem/1.55 system-ui,sans-serif;max-width:49rem;padding:clamp(1.1rem,5vw,3rem)}
+  h1,h2,h3,.lead{font-family:Georgia,serif;font-weight:normal;line-height:1.15;text-wrap:pretty}
+  h1{font-size:clamp(4rem,14vw,6.5rem);margin:.3rem 0;letter-spacing:-.055em}
+  h2{font-size:clamp(1.8rem,5vw,2.35rem);margin:.5rem 0 1.3rem}
+  h3{font-size:1.35rem;font-weight:bold;line-height:1.3;margin:0}
+  .lead{font-size:clamp(1.5rem,4vw,2rem);line-height:1.24;margin:.7rem 0 1.2rem}
+  .label{font-size:.78rem;font-weight:700;color:var(--rust);text-transform:uppercase;letter-spacing:.12em}
+  a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+  a:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  p{margin:.6rem 0}
+  nav{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;border-block:1px solid var(--rule);padding:.9rem 0;margin:1.6rem 0 1rem;font-size:.93rem}
+
+  body{line-height:1.65;max-width:48rem;padding-top:1rem}
+  nav{justify-content:space-between;align-items:center;margin:.5rem 0 2.3rem}
+  nav a{font-weight:600}
+  h1{font-size:clamp(2rem,6.3vw,3.2rem);letter-spacing:-.03em;margin:.6rem 0 1rem}
+  .lead{font-size:clamp(1.3rem,4.2vw,1.68rem);line-height:1.4}
+  h2{font-size:1.7rem;line-height:1.25;margin:1.8rem 0 .55rem}
+  p{margin:.8rem 0}
+  .note,footer,small{font-size:.92rem;color:var(--soft)}
+  .read{border-block:1px solid var(--rule);padding:1rem 0;margin:1.5rem 0}
+  .read p{margin:0 0 .4rem}
+  .take{border-left:3px solid var(--rust);padding-left:1rem;font:1.28rem/1.45 Georgia,serif;margin:1.8rem 0}
+  section,aside{padding:clamp(1rem,4vw,1.55rem);background:var(--wash);margin:1.7rem 0}
+  section h2,aside h2{margin-top:0}
+  section p:last-child,aside p:last-child{margin-bottom:0}
+  summary,button{font:600 1rem/1.5 system-ui,sans-serif;cursor:pointer;color:var(--accent)}
+  summary{padding:.6rem 0}
+  details{border-top:1px solid var(--rule)}
+  :focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  table{width:100%;font-size:.94rem;border-collapse:collapse;margin:1rem 0;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:.5rem .32rem;border-bottom:1px solid var(--rule);vertical-align:top;overflow-wrap:normal}
+  th{font-weight:600}
+  .math{font-variant-numeric:tabular-nums;font-weight:600;margin:1rem 0;color:var(--accent)}
+  button{background:var(--paper);border:1px solid var(--accent);padding:.4rem .8rem;border-radius:4px}
+  input[type=range]{width:100%;accent-color:var(--accent);margin:1rem 0;cursor:pointer}
+  .meter{height:.7rem;overflow:hidden;background:var(--rule);margin:.4rem 0 1rem}
+  .meter span{display:block;background:var(--accent);height:100%}
+  .meter.loss span{background:var(--rust)}
+  output{display:block;margin-bottom:.8rem;font-variant-numeric:tabular-nums}
+  footer{margin-top:2rem}
+  footer nav{margin:1rem 0}
+  @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
+  @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+</style>
+<main>
+<nav aria-label="Course"><a href="index.html#practice">Incerto · All lessons</a><span>Final task</span></nav>
+<header>
+<div class="label">A decision under uncertainty</div>
+<h1>Should Mira sign the lease?</h1>
+<p class="lead">The agent needs an answer by Friday. Write Mira a short recommendation she could use even if your sales forecast turns out to be wrong.</p>
+</header>
+<p>Use the facts below for this invented case. Earlier lessons varied the bakery’s numbers to isolate different ideas. This is a fresh decision with its own assumptions.</p>
+<h2>What Mira knows</h2>
+<p>For twelve Saturdays in a row she sold every one of her 100 loaves. She never counted customers she turned away. A weekend market nearby will close for two months. The agent predicts another 40 sales every Saturday in the new shop and offers introductions to three successful tenants. The building owner pays the agent 300 coins on signing.</p>
+<p>Each extra loaf sold contributes three coins after ingredients and extra labour. Assume she bakes only prepaid extra orders, can handle up to 60 additional loaves each Saturday and has no extra weekday sales. Both expansion plans cost the same per loaf.</p>
+<table><thead><tr><th>Plan</th><th>Additional cost</th><th>Can she stop?</th></tr></thead><tbody>
+<tr><th>Current shop</th><td>0</td><td>No new commitment. She can still count unfilled requests.</td></tr>
+<tr><th>Lease</th><td>90 coins a week for 260 weeks</td><td>No exit or sublet. Each weekly payment is due even in a quiet week.</td></tr>
+<tr><th>Kitchen trial</th><td>20 coins to reserve each week, plus 100 if used</td><td>Reserve one week at a time for up to four weeks. Decide whether to use it after orders close.</td></tr>
+</tbody></table>
+<p>The existing shop covers its own bills exactly. Mira has 600 coins for expansion. If a payment exceeds what remains, the bakery closes in this model. New earnings can replenish the reserve. A missed payment ends the exercise. Ignore borrowing, interest and resale.</p>
+<h2>Write before you look</h2>
+<ol>
+<li><strong>Evidence.</strong> How much extra demand can a sellout prove? Which missing cases would you ask the agent about?</li>
+<li><strong>Exposure.</strong> Find the lease’s weekly break-even sales. At just ten extra orders every week, when would the reserve run out? How much could four unused reservations cost?</li>
+<li><strong>Responsibility.</strong> Who benefits immediately? Who would bear the cost of closure?</li>
+<li><strong>Recommendation.</strong> Choose a plan. Give one reason to reject your own choice, one way to learn more and one condition that would change your mind.</li>
+</ol>
+<aside aria-label="Interactive example"><h2>Test a steady level of demand</h2><p>Use one fixed number of extra orders every Saturday. The trial includes its fee and uses the kitchen only if the extra contribution covers the additional 100. The lease lasts much longer than the trial.</p><label for="x">Prepaid extra loaves each week <strong style="display:inline-block;background:var(--paper);padding:0 .5em;border-radius:4px" id="val">40</strong></label><input id="x" type="range" min="0" max="60" step="1" value="40"><output for="x" id="out" aria-live="polite"></output><button type="button" id="reset">Reset example</button><p class="note">At 40 orders the lease earns 30 coins weekly and the trial breaks even. At ten orders the lease loses 60 weekly and Mira declines the kitchen, losing the 20 fee. These scenarios are illustrations, not a demand forecast.</p></aside><script>{const x=document.getElementById('x'), out=document.getElementById('out'),val=document.getElementById('val');const bar=(pct,bad=false)=>'<div aria-hidden="true" class="meter'+(bad?' loss':'')+'"><span style="width:'+Math.max(0,Math.min(100,pct))+'%"></span></div>';function draw(){const v=Number(x.value);val.textContent=v;let net=v*3-90,t=Math.max(0,v*3-100)-20;out.innerHTML='Lease · '+net+' coins per week<br>Trial · '+t+' coins per week ('+(t*4)+' over four weeks)<br>Stay as is · 0 coins per week<br>'+(net<0?'First missed lease payment · week '+(Math.floor(600/(-net))+1):'Lease payments covered at this steady demand.');}x.addEventListener('input',draw);document.getElementById('reset').onclick=()=>{x.value=x.defaultValue;draw()};draw()}</script>
+<section aria-label="Sample answer">
+<h2>Compare your recommendation</h2>
+<details><summary>Read one defensible answer</summary>
+<p>I would count requests at the current shop first and then try a rented kitchen for up to four weeks if customers will prepay. A sellout establishes demand for the 100 we supplied. It cannot distinguish zero unfilled orders from 60. I would ask for all comparable tenants, including those who closed, and look at demand while the market is away.</p>
+<p>The lease commits us to 90 × 260 = 23,400 coins in extra rent. We need 90 ÷ 3 = 30 additional sales each week to cover it. At ten sales we lose 60 each week. Ten weeks use all 600 coins. Week 11 brings the first payment we cannot meet. Even a busy year later cannot save a shop that has already closed.</p>
+<p>Four unused reservations cost 80, leaving 520. With 34 orders we would collect 102, enough to justify the additional 100 once the fee is paid. We still lose 18 overall that week. We need 40 orders to cover both parts of the trial price. These are different decisions, as in <a href="lesson-12.html">Lesson 12</a>.</p>
+<p>The agent keeps 300 as soon as we sign. We risk the business and staff risk their jobs. I would pay for any extra shifts and ask the team whether the trial disrupts ordinary orders.</p>
+<p>The strongest argument against my plan is that delaying may cost us this location. If demand really holds at 40, the lease earns 30 more each week than staying put. But a short trial cannot establish five years of demand. I would reconsider if repeat orders persist through the market closure and the owner offers an exit clause that limits total losses to an amount we can absorb.</p>
+</details>
+<details><summary>Change the order of events</summary>
+<p>Try twelve weeks with ten extra orders and twelve with 50. The mean is 30. With the busy weeks first, Mira adds 720 to her reserve before losing 720, finishing with 600. With the quiet weeks first, she cannot pay in week 11. The same scheduled orders have different consequences because she cannot skip ahead to a later gain. Revisit <a href="lesson-16.html">Lesson 16</a>.</p>
+</details>
+</section>
+<h2>Transfer the idea</h2>
+<p>A designer with one promising client wants to leave a job and start a studio. Explain which part of Mira’s decision applies, which part breaks down and one test the designer could run.</p>
+<details><summary>Compare your reasoning</summary>
+<p>One enthusiastic client could disappear, just like the office order in <a href="lesson-05.html">Lesson 5</a>. A paid pilot, where permitted, can reveal demand and the true hours required. A career change can also build skills and relationships that remain valuable after the studio closes. A lease payment captures little of that benefit. Ask how easily the designer could return to employment before calling the decision irreversible.</p>
+</details>
+<p class="take">You can explain your choice when you can name the evidence you lack, the loss you cannot absorb, who bears it and what would make you choose differently.</p>
+</main>
+<footer><nav aria-label="Continue"><a rel="prev" href="lesson-16.html">← Lesson 16</a><a href="index.html">Return to the course →</a></nav></footer>
+</html>

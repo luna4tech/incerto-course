@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01 · Luck and skill | Incerto</title>
+<style>
+
+  :root{color-scheme:light dark;--paper:#faf8f1;--ink:#202c2b;--soft:#52605c;--accent:#00665a;--rust:#9c4126;--rule:#cdcfc3;--wash:#e6efe8}
+  @media(prefers-color-scheme:dark){:root{--paper:#15201f;--ink:#f3f2e7;--soft:#bfcbc5;--accent:#89dac3;--rust:#ffb290;--rule:#40504a;--wash:#203632}}
+  *{box-sizing:border-box}
+  body{margin:0 auto;background:var(--paper);color:var(--ink);font:1.04rem/1.55 system-ui,sans-serif;max-width:49rem;padding:clamp(1.1rem,5vw,3rem)}
+  h1,h2,h3,.lead{font-family:Georgia,serif;font-weight:normal;line-height:1.15;text-wrap:pretty}
+  h1{font-size:clamp(4rem,14vw,6.5rem);margin:.3rem 0;letter-spacing:-.055em}
+  h2{font-size:clamp(1.8rem,5vw,2.35rem);margin:.5rem 0 1.3rem}
+  h3{font-size:1.35rem;font-weight:bold;line-height:1.3;margin:0}
+  .lead{font-size:clamp(1.5rem,4vw,2rem);line-height:1.24;margin:.7rem 0 1.2rem}
+  .label{font-size:.78rem;font-weight:700;color:var(--rust);text-transform:uppercase;letter-spacing:.12em}
+  a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+  a:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  p{margin:.6rem 0}
+  nav{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;border-block:1px solid var(--rule);padding:.9rem 0;margin:1.6rem 0 1rem;font-size:.93rem}
+
+  body{line-height:1.65;max-width:48rem;padding-top:1rem}
+  nav{justify-content:space-between;align-items:center;margin:.5rem 0 2.3rem}
+  nav a{font-weight:600}
+  h1{font-size:clamp(2rem,6.3vw,3.2rem);letter-spacing:-.03em;margin:.6rem 0 1rem}
+  .lead{font-size:clamp(1.3rem,4.2vw,1.68rem);line-height:1.4}
+  h2{font-size:1.7rem;line-height:1.25;margin:1.8rem 0 .55rem}
+  p{margin:.8rem 0}
+  .note,footer,small{font-size:.92rem;color:var(--soft)}
+  .read{border-block:1px solid var(--rule);padding:1rem 0;margin:1.5rem 0}
+  .read p{margin:0 0 .4rem}
+  .take{border-left:3px solid var(--rust);padding-left:1rem;font:1.28rem/1.45 Georgia,serif;margin:1.8rem 0}
+  section,aside{padding:clamp(1rem,4vw,1.55rem);background:var(--wash);margin:1.7rem 0}
+  section h2,aside h2{margin-top:0}
+  section p:last-child,aside p:last-child{margin-bottom:0}
+  summary,button{font:600 1rem/1.5 system-ui,sans-serif;cursor:pointer;color:var(--accent)}
+  summary{padding:.6rem 0}
+  details{border-top:1px solid var(--rule)}
+  :focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  table{width:100%;font-size:.94rem;border-collapse:collapse;margin:1rem 0;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:.5rem .32rem;border-bottom:1px solid var(--rule);vertical-align:top;overflow-wrap:anywhere}
+  th{font-weight:600}
+  .math{font-variant-numeric:tabular-nums;font-weight:600;margin:1rem 0;color:var(--accent)}
+  button{background:var(--paper);border:1px solid var(--accent);padding:.4rem .8rem;border-radius:4px}
+  input[type=range]{width:100%;accent-color:var(--accent);margin:1rem 0;cursor:pointer}
+  .meter{height:.7rem;overflow:hidden;background:var(--rule);margin:.4rem 0 1rem}
+  .meter span{display:block;background:var(--accent);height:100%}
+  .meter.loss span{background:var(--rust)}
+  output{display:block;margin-bottom:.8rem;font-variant-numeric:tabular-nums}
+  footer{margin-top:2rem}
+  footer nav{margin:1rem 0}
+  @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
+  @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+</style>
+<main>
+<nav aria-label="Course"><a href="index.html#lesson-01">Incerto · All lessons</a><span>Evidence · 01 / 16</span></nav>
+<header>
+<div class="label">Luck and skill</div>
+<h1>Was the baker skilled, lucky, or both?</h1>
+<p class="note">You’ll learn to judge a decision using only the information available when it was made. No probability background needed.</p>
+<p class="lead">Mira baked twice as much bread as usual on Saturday. By noon she had sold every loaf. Would you hire her to forecast demand for your shop?</p>
+</header>
+<p>Set aside the fact that she sold out. What would you want to know about Friday evening, when she ordered the flour?</p>
+<p>Suppose Mira usually sells 80 loaves. She prepared 160 because she had 80 extra prepaid orders for a conference. She checked the date, the oven capacity and the cost of an extra shift. You now have evidence of planning.</p>
+<p>Now imagine another version. Mira had no orders. She doubled the batch on a whim, and a broken-down tour bus happened to leave 80 hungry passengers at her door. Assume every loaf sells at the same price. Total sales for Saturday’s bread are identical in both versions.</p>
+<h2>The result we never see</h2>
+<p>Taleb calls the other ways events could have unfolded <strong>alternative histories</strong>. In his example, a survivor receives a fortune after taking a potentially fatal gamble. The fortune is visible. The danger that the winner escaped leaves no mark on the money.</p>
+<p>There are two separate questions here. What did Mira control? And how much did the result depend on something going her way? Skill can improve the chances of success while luck still decides what happens on a particular day.</p>
+<div class="read"><p><strong>Read with a question in mind.</strong> What disappears from view when the observer sees only the winner’s wealth?</p><small><a href="../../Incerto.pdf#page=85">Fooled by Randomness · Ch. 2, pp. 85–87</a></small></div>
+<h2>Replay Saturday with one change</h2>
+<p>Keep the unplanned batch of 160. If no bus arrives, Mira sells 80 and has 80 left. If a smaller group buys 30, she has 50 left. Nothing about her Friday reasoning changed across these three Saturdays. We have no reason to treat the three possibilities as equally likely.</p>
+<p>Now give her one new fact on Friday. A nearby café promises to buy any surplus at a price that covers her extra costs. Suddenly the same batch size is easier to defend. The guarantee changes what she can lose even if her forecasting skill stays the same.</p>
+<h2>How would we recognize skill?</h2>
+<p>Ask Mira to record her forecast, assumptions and backup plan before each weekend. Compare those forecasts over many comparable weekends with a simple rule such as “make last week’s quantity.” Keep track of customers turned away as well as leftovers. A sellout hides how many more people wanted bread.</p>
+<p>One surprise can reveal a possibility she missed. A series of fair comparisons gives us better evidence about her judgment.</p>
+<section aria-label="Practice"><h2>Try it yourself</h2>
+<p>A team skipped its usual rehearsal for a live product demonstration. The demo went perfectly. What would make you comfortable recommending the same choice next time?</p>
+<details><summary>Compare your reasoning</summary>
+<p>Find out whether they had already tested this exact version in the same setting, what a failure would cost and whether a recorded backup was ready. With reliable tests and an easy fallback, skipping could be reasonable. A single smooth performance tells us little about those safeguards.</p>
+</details></section>
+<p class="take">Before praising a decision, replay it with the same information and a different piece of luck.</p>
+<p>So far we have imagined missing outcomes for one baker. What if entire bakeries are missing from the evidence?</p>
+</main>
+<footer>
+<nav aria-label="Continue"><a href="index.html">← Course overview</a>
+<a rel="next" href="lesson-02.html">Lesson 02 →</a></nav>
+PDF pages refer to the five-book Random House omnibus. The bakery, practice cases and interactive models are invented for this course.
+</footer>
+</html>

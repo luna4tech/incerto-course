@@ -1,0 +1,19 @@
+# Track only the static course, its public build and the publishing files.
+/*
+!/.gitignore
+!/README.md
+!/build-pages.mjs
+!/tutorial/
+/tutorial/*
+!/tutorial/incerto/
+/tutorial/incerto/*
+!/tutorial/incerto/index.html
+!/tutorial/incerto/lesson-??.html
+!/tutorial/incerto/final-task.html
+!/docs/
+/docs/*
+!/docs/.nojekyll
+!/docs/index.html
+!/docs/lesson-??.html
+!/docs/final-task.html
+*.pdf

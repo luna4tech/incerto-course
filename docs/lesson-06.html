@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>06 · Mediocristan and Extremistan | Incerto</title>
+<style>
+
+  :root{color-scheme:light dark;--paper:#faf8f1;--ink:#202c2b;--soft:#52605c;--accent:#00665a;--rust:#9c4126;--rule:#cdcfc3;--wash:#e6efe8}
+  @media(prefers-color-scheme:dark){:root{--paper:#15201f;--ink:#f3f2e7;--soft:#bfcbc5;--accent:#89dac3;--rust:#ffb290;--rule:#40504a;--wash:#203632}}
+  *{box-sizing:border-box}
+  body{margin:0 auto;background:var(--paper);color:var(--ink);font:1.04rem/1.55 system-ui,sans-serif;max-width:49rem;padding:clamp(1.1rem,5vw,3rem)}
+  h1,h2,h3,.lead{font-family:Georgia,serif;font-weight:normal;line-height:1.15;text-wrap:pretty}
+  h1{font-size:clamp(4rem,14vw,6.5rem);margin:.3rem 0;letter-spacing:-.055em}
+  h2{font-size:clamp(1.8rem,5vw,2.35rem);margin:.5rem 0 1.3rem}
+  h3{font-size:1.35rem;font-weight:bold;line-height:1.3;margin:0}
+  .lead{font-size:clamp(1.5rem,4vw,2rem);line-height:1.24;margin:.7rem 0 1.2rem}
+  .label{font-size:.78rem;font-weight:700;color:var(--rust);text-transform:uppercase;letter-spacing:.12em}
+  a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+  a:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  p{margin:.6rem 0}
+  nav{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;border-block:1px solid var(--rule);padding:.9rem 0;margin:1.6rem 0 1rem;font-size:.93rem}
+
+  body{line-height:1.65;max-width:48rem;padding-top:1rem}
+  nav{justify-content:space-between;align-items:center;margin:.5rem 0 2.3rem}
+  nav a{font-weight:600}
+  h1{font-size:clamp(2rem,6.3vw,3.2rem);letter-spacing:-.03em;margin:.6rem 0 1rem}
+  .lead{font-size:clamp(1.3rem,4.2vw,1.68rem);line-height:1.4}
+  h2{font-size:1.7rem;line-height:1.25;margin:1.8rem 0 .55rem}
+  p{margin:.8rem 0}
+  .note,footer,small{font-size:.92rem;color:var(--soft)}
+  .read{border-block:1px solid var(--rule);padding:1rem 0;margin:1.5rem 0}
+  .read p{margin:0 0 .4rem}
+  .take{border-left:3px solid var(--rust);padding-left:1rem;font:1.28rem/1.45 Georgia,serif;margin:1.8rem 0}
+  section,aside{padding:clamp(1rem,4vw,1.55rem);background:var(--wash);margin:1.7rem 0}
+  section h2,aside h2{margin-top:0}
+  section p:last-child,aside p:last-child{margin-bottom:0}
+  summary,button{font:600 1rem/1.5 system-ui,sans-serif;cursor:pointer;color:var(--accent)}
+  summary{padding:.6rem 0}
+  details{border-top:1px solid var(--rule)}
+  :focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  table{width:100%;font-size:.94rem;border-collapse:collapse;margin:1rem 0;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:.5rem .32rem;border-bottom:1px solid var(--rule);vertical-align:top;overflow-wrap:anywhere}
+  th{font-weight:600}
+  .math{font-variant-numeric:tabular-nums;font-weight:600;margin:1rem 0;color:var(--accent)}
+  button{background:var(--paper);border:1px solid var(--accent);padding:.4rem .8rem;border-radius:4px}
+  input[type=range]{width:100%;accent-color:var(--accent);margin:1rem 0;cursor:pointer}
+  .meter{height:.7rem;overflow:hidden;background:var(--rule);margin:.4rem 0 1rem}
+  .meter span{display:block;background:var(--accent);height:100%}
+  .meter.loss span{background:var(--rust)}
+  output{display:block;margin-bottom:.8rem;font-variant-numeric:tabular-nums}
+  footer{margin-top:2rem}
+  footer nav{margin:1rem 0}
+  @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
+  @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+</style>
+<main>
+<nav aria-label="Course"><a href="index.html#lesson-06">Incerto · All lessons</a><span>Surprise · 06 / 16</span></nav>
+<header>
+<div class="label">Mediocristan and Extremistan</div>
+<h1>Can one observation change the whole picture?</h1>
+<p class="note">Use Lesson 5’s question about dependence to test how much one observation can move an average.</p>
+<p class="lead">One more person walks into a room of 100 adults. Could the average height double? Could the average wealth double?</p>
+</header>
+<p>The arithmetic mean, often called the average, is a total divided by a count. Begin with 100 people averaging 170 cm. Their heights add to 17,000 cm. Add a very tall person of 220 cm. The new average is 17,220 ÷ 101, or about 170.5 cm.</p>
+<p>For the average to reach 340 cm, the newcomer would need to measure 34,340 − 17,000 = 17,340 cm. That is 173.4 metres. Human height puts a practical limit on the influence of one person.</p>
+<p>Now give each original person 10,000 coins. Their total wealth is one million coins. A newcomer with 1,020,000 coins brings the total to 2,020,000. Divide by 101 and the mean is exactly 20,000. Nobody in the original group got richer.</p>
+<h2>Two imaginary countries</h2>
+<p>Taleb calls the first kind of setting <strong>Mediocristan</strong>. As a group grows, one observation usually matters less and less to its total. In <strong>Extremistan</strong>, a single observation can still account for a large share. Wealth and book sales are his examples.</p>
+<div class="read"><p><strong>Read with a question in mind.</strong> Compare the extra person in Taleb’s stadium with the extra author in his publishing example. What limits the largest possible observation in each?</p><small>The Black Swan · Ch. 3, pp. 573–575</small></div>
+<h2>How typical is the average?</h2>
+<p>Put all 101 people in order from poorest to richest. The person in position 51 gives the <strong>median</strong>, the middle value. Here it stays at 10,000 even as the mean doubles. The mean answers a question about equal redistribution. The median describes the middle person.</p>
+<aside aria-label="Interactive example"><h2>Invite a different guest</h2><p>The original hundred people still have 10,000 coins each. The bar shows the newcomer’s share of the whole room’s wealth.</p><label for="x">Newcomer’s wealth in thousands of coins <strong style="display:inline-block;background:var(--paper);padding:0 .5em;border-radius:4px" id="val">1020</strong></label><input id="x" type="range" min="0" max="5000" step="10" value="1020"><output for="x" id="out" aria-live="polite"></output><button type="button" id="reset">Reset example</button><p class="note">At 10 thousand coins, the newcomer is typical. At 5 million, one person owns over 83% of the total. This constructed crowd illustrates sensitivity. It cannot tell us how often large fortunes occur.</p></aside><script>{const x=document.getElementById('x'), out=document.getElementById('out'),val=document.getElementById('val');const bar=(pct,bad=false)=>'<div aria-hidden="true" class="meter'+(bad?' loss':'')+'"><span style="width:'+Math.max(0,Math.min(100,pct))+'%"></span></div>';function draw(){const v=Number(x.value);val.textContent=v;let total=1000000+1000*v,s=100000*v/total;out.innerHTML='Mean · '+(total/101).toLocaleString('en-US',{maximumFractionDigits:0})+' coins<br>Median · 10,000 coins<br>Newcomer’s share · '+s.toFixed(1)+'%'+bar(s);}x.addEventListener('input',draw);document.getElementById('reset').onclick=()=>{x.value=x.defaultValue;draw()};draw()}</script>
+<p>Mira can bake only so many loaves in one oven each morning. Her online recipe can reach a million readers without a million ovens. The quantity you choose to study determines which comparison helps.</p>
+<p>A few extreme observations are a reason to investigate. They cannot, on their own, establish the mathematical pattern of rare values in a population.</p>
+<section aria-label="Practice"><h2>Try it yourself</h2>
+<p>An author’s five articles received 10, 10, 10, 10 and 960 views. Which number would you report to a typical writer? Which would you use to plan for total traffic?</p>
+<details><summary>Compare your reasoning</summary>
+<p>The median is 10. The mean is 1,000 ÷ 5 = 200. Four articles received only 10 views, so the median best describes the usual article here. The site handled 1,000 views in total, 96% from one article. For capacity you would also want the timing of those views.</p>
+</details></section>
+<p class="take">Ask how much your conclusion would change if one unusually large observation entered or left the data.</p>
+<p>The article with 960 views dominates its group. Is dominance enough to make it a Black Swan?</p>
+</main>
+<footer>
+<nav aria-label="Continue"><a rel="prev" href="lesson-05.html">← Lesson 05</a>
+<a rel="next" href="lesson-07.html">Lesson 07 →</a></nav>
+PDF pages refer to the five-book Random House omnibus. The bakery, practice cases and interactive models are invented for this course.
+</footer>
+</html>

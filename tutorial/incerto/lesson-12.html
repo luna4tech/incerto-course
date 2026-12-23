@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>12 · Optionality and experimentation | Incerto</title>
+<style>
+
+  :root{color-scheme:light dark;--paper:#faf8f1;--ink:#202c2b;--soft:#52605c;--accent:#00665a;--rust:#9c4126;--rule:#cdcfc3;--wash:#e6efe8}
+  @media(prefers-color-scheme:dark){:root{--paper:#15201f;--ink:#f3f2e7;--soft:#bfcbc5;--accent:#89dac3;--rust:#ffb290;--rule:#40504a;--wash:#203632}}
+  *{box-sizing:border-box}
+  body{margin:0 auto;background:var(--paper);color:var(--ink);font:1.04rem/1.55 system-ui,sans-serif;max-width:49rem;padding:clamp(1.1rem,5vw,3rem)}
+  h1,h2,h3,.lead{font-family:Georgia,serif;font-weight:normal;line-height:1.15;text-wrap:pretty}
+  h1{font-size:clamp(4rem,14vw,6.5rem);margin:.3rem 0;letter-spacing:-.055em}
+  h2{font-size:clamp(1.8rem,5vw,2.35rem);margin:.5rem 0 1.3rem}
+  h3{font-size:1.35rem;font-weight:bold;line-height:1.3;margin:0}
+  .lead{font-size:clamp(1.5rem,4vw,2rem);line-height:1.24;margin:.7rem 0 1.2rem}
+  .label{font-size:.78rem;font-weight:700;color:var(--rust);text-transform:uppercase;letter-spacing:.12em}
+  a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+  a:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  p{margin:.6rem 0}
+  nav{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;border-block:1px solid var(--rule);padding:.9rem 0;margin:1.6rem 0 1rem;font-size:.93rem}
+
+  body{line-height:1.65;max-width:48rem;padding-top:1rem}
+  nav{justify-content:space-between;align-items:center;margin:.5rem 0 2.3rem}
+  nav a{font-weight:600}
+  h1{font-size:clamp(2rem,6.3vw,3.2rem);letter-spacing:-.03em;margin:.6rem 0 1rem}
+  .lead{font-size:clamp(1.3rem,4.2vw,1.68rem);line-height:1.4}
+  h2{font-size:1.7rem;line-height:1.25;margin:1.8rem 0 .55rem}
+  p{margin:.8rem 0}
+  .note,footer,small{font-size:.92rem;color:var(--soft)}
+  .read{border-block:1px solid var(--rule);padding:1rem 0;margin:1.5rem 0}
+  .read p{margin:0 0 .4rem}
+  .take{border-left:3px solid var(--rust);padding-left:1rem;font:1.28rem/1.45 Georgia,serif;margin:1.8rem 0}
+  section,aside{padding:clamp(1rem,4vw,1.55rem);background:var(--wash);margin:1.7rem 0}
+  section h2,aside h2{margin-top:0}
+  section p:last-child,aside p:last-child{margin-bottom:0}
+  summary,button{font:600 1rem/1.5 system-ui,sans-serif;cursor:pointer;color:var(--accent)}
+  summary{padding:.6rem 0}
+  details{border-top:1px solid var(--rule)}
+  :focus-visible{outline:3px solid var(--rust);outline-offset:3px}
+  table{width:100%;font-size:.94rem;border-collapse:collapse;margin:1rem 0;font-variant-numeric:tabular-nums}
+  th,td{text-align:left;padding:.5rem .32rem;border-bottom:1px solid var(--rule);vertical-align:top;overflow-wrap:anywhere}
+  th{font-weight:600}
+  .math{font-variant-numeric:tabular-nums;font-weight:600;margin:1rem 0;color:var(--accent)}
+  button{background:var(--paper);border:1px solid var(--accent);padding:.4rem .8rem;border-radius:4px}
+  input[type=range]{width:100%;accent-color:var(--accent);margin:1rem 0;cursor:pointer}
+  .meter{height:.7rem;overflow:hidden;background:var(--rule);margin:.4rem 0 1rem}
+  .meter span{display:block;background:var(--accent);height:100%}
+  .meter.loss span{background:var(--rust)}
+  output{display:block;margin-bottom:.8rem;font-variant-numeric:tabular-nums}
+  footer{margin-top:2rem}
+  footer nav{margin:1rem 0}
+  @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
+  @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+</style>
+<main>
+<nav aria-label="Course"><a href="index.html#lesson-12">Incerto · All lessons</a><span>Response · 12 / 16</span></nav>
+<header>
+<div class="label">Optionality and experimentation</div>
+<h1>What is the freedom to change your mind worth?</h1>
+<p class="note">Use Lesson 8’s payoffs to put a price on the ability to walk away.</p>
+<p class="lead">For 20 coins Mira can reserve a larger kitchen for Saturday. On Friday she can take it for another 100 coins or decline. Is she buying kitchen space or buying time to learn?</p>
+</header>
+<p>Taleb retells Aristotle’s story of Thales, who secured access to olive presses before the harvest. When the crop was abundant, many growers wanted those presses. One reading celebrates a clever harvest forecast. Taleb draws our attention to the terms Thales arranged before he knew the outcome.</p>
+<p>An <strong>option</strong> gives its holder a choice later, at terms agreed now. The holder can decline. Someone on the other side must be ready to deliver if the holder accepts. That difference creates unequal consequences when conditions change.</p>
+<p>What matters to Mira is the order of events. She pays a small fee, sees the prepaid orders and only then decides whether to rent. If the orders arrived after she had to commit, much of the value of waiting would disappear.</p>
+<div class="read"><p><strong>Read with a question in mind.</strong> Read <a href="../../Incerto.pdf#page=1447">the setup on pp. 1447–1448</a> and then p. 1449. Which part of the deal limits what Thales could lose? What would happen if that privilege cost too much?</p><small><a href="../../Incerto.pdf#page=1449">Antifragile · Ch. 12, p. 1449</a></small></div>
+<h2>Two decisions on two different days</h2>
+<p>Assume the extra bread brings in 0 coins on a quiet weekend or 300 on a busy one, after ingredients and labour but before kitchen costs. Doing nothing earns zero extra. The booking fee is never refunded.</p>
+<p>On a quiet Friday, decline. The total loss is 20. On a busy Friday, rent. The net gain is 300 − 100 − 20 = 180. An immediate, binding rental for 100 would give −100 or +200. Flexibility improves the bad outcome and costs 20 in the good one.</p>
+<aside aria-label="Interactive example"><h2>When should Mira use the kitchen?</h2><p>Move the value of confirmed extra orders after ingredients and labour. Assume she can fill them only in the rented kitchen.</p><label for="x">Extra value in coins <strong style="display:inline-block;background:var(--paper);padding:0 .5em;border-radius:4px" id="val">80</strong></label><input id="x" type="range" min="0" max="300" step="5" value="80"><output for="x" id="out" aria-live="polite"></output><button type="button" id="reset">Reset example</button><p class="note">At 105, renting leaves a loss of 15 overall. Declining loses 20. Once paid, the fee cannot be recovered. The Friday decision changes only the extra 100.</p></aside><script>{const x=document.getElementById('x'), out=document.getElementById('out'),val=document.getElementById('val');const bar=(pct,bad=false)=>'<div aria-hidden="true" class="meter'+(bad?' loss':'')+'"><span style="width:'+Math.max(0,Math.min(100,pct))+'%"></span></div>';function draw(){const v=Number(x.value);val.textContent=v;let gain=Math.max(0,v-100)-20;out.innerHTML=(v>100?'Rent the kitchen.':v===100?'Either Friday choice costs the same.':'Decline the rental.')+'<br>With reservation · '+gain+' coins<br>Binding rental · '+(v-100)+' coins<br>No booking · 0 coins';}x.addEventListener('input',draw);document.getElementById('reset').onclick=()=>{x.value=x.defaultValue;draw()};draw()}</script>
+<h2>Should she buy the option at all?</h2>
+<p>Imagine ten weekends, only one busy. Nine losses of 20 exactly cancel one gain of 180. Fewer busy weekends would make repeated reservations costly. Limited loss on one attempt can still add up.</p>
+<p>A useful experiment also tells Mira something. She could record repeat customers and full-price orders, then decide whether to reserve again. Collecting information has value only if she can act on it.</p>
+<section aria-label="Practice"><h2>Try it yourself</h2>
+<p>A workshop charges 10 coins to reserve a seat and 40 more to attend. After reserving, you learn the session is worth 45 coins to you. Attend or skip? Would you have reserved with that knowledge?</p>
+<details><summary>Compare your reasoning</summary>
+<p>Attend if the only remaining cost is 40. You gain five relative to skipping. Overall you spend 50 for a benefit of 45, so you would have declined the reservation if you had known in advance. The two answers differ because the first payment is irreversible.</p>
+</details></section>
+<p class="take">Write down what you pay now, what you will learn, and which choice you can still make afterwards.</p>
+<p>If ten small experiments can quietly become one large commitment, how can Mira keep the rest of the shop out of danger?</p>
+</main>
+<footer>
+<nav aria-label="Continue"><a rel="prev" href="lesson-11.html">← Lesson 11</a>
+<a rel="next" href="lesson-13.html">Lesson 13 →</a></nav>
+PDF pages refer to the five-book Random House omnibus. The bakery, practice cases and interactive models are invented for this course.
+</footer>
+</html>
