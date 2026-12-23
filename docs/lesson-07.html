@@ -56,6 +56,11 @@
   #video figcaption{font-size:.93rem;color:var(--soft);margin-bottom:.55rem}
   #video strong{color:var(--accent)}
   video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:.5rem;outline:1px solid var(--rule)}
+  /* Leave room for native controls so captions stay below the diagrams. */
+  @supports (height:1cqw){
+    #video{container-type:inline-size}
+    video:not(:fullscreen){height:calc(56.25cqw + 80px);object-position:center top;background:#102421}
+  }
   video:focus-visible{outline:3px solid var(--rust)}
   video::cue{font-size:78%;background:rgba(10,35,30,.94);color:white}
   #video details{border-top:0;border-bottom:1px solid var(--rule)}

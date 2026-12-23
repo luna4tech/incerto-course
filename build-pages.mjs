@@ -20,6 +20,10 @@ const videos = new Map([
   ['lesson-10', '1:29'],
   ['lesson-11', '1:33'],
   ['lesson-12', '1:33'],
+  ['lesson-13', '1:25'],
+  ['lesson-14', '1:16'],
+  ['lesson-15', '1:32'],
+  ['lesson-16', '1:46'],
 ]);
 
 // Only published exports live in docs/video. Rebuilding needs no local production files.
@@ -67,6 +71,11 @@ async function addVideos(name, html) {
   #video figcaption{font-size:.93rem;color:var(--soft);margin-bottom:.55rem}
   #video strong{color:var(--accent)}
   video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:.5rem;outline:1px solid var(--rule)}
+  /* Leave room for native controls so captions stay below the diagrams. */
+  @supports (height:1cqw){
+    #video{container-type:inline-size}
+    video:not(:fullscreen){height:calc(56.25cqw + 80px);object-position:center top;background:#102421}
+  }
   video:focus-visible{outline:3px solid var(--rust)}
   video::cue{font-size:78%;background:rgba(10,35,30,.94);color:white}
   #video details{border-top:0;border-bottom:1px solid var(--rule)}

@@ -1,0 +1,60 @@
+WEBVTT
+
+00:00.530 --> 00:07.754
+Mira is packing twelve lunches for a meeting. Eleven guests
+prefer cheese but will also eat a vegetable sandwich.
+
+00:08.104 --> 00:10.583
+One guest will only eat
+the vegetable sandwich.
+
+00:10.983 --> 00:15.448
+If Mira has to send just one kind that
+everyone can eat, what should she pack?
+
+00:17.948 --> 00:25.073
+Twelve vegetable sandwiches. A single constraint sets the menu,
+even though eleven people would have voted for cheese.
+
+00:25.523 --> 00:30.696
+Taleb calls this the minority rule. What matters
+here is the difference in who can switch.
+
+00:31.146 --> 00:37.097
+But why send only one kind? Vegetables cost four
+coins per lunch. That's forty-eight for everyone.
+
+00:37.497 --> 00:43.851
+Cheese costs three. Eleven cheese and one vegetable
+cost thirty-seven, before any extra setup.
+
+00:44.251 --> 00:46.739
+How much extra setup
+would erase that saving?
+
+00:49.239 --> 00:56.323
+Eleven coins makes it a tie. If setup costs fifteen,
+two kinds cost fifty-two. A common menu is cheaper.
+
+00:56.723 --> 01:00.883
+Now one guest can only eat cheese.
+Neither sandwich works for everyone.
+
+01:01.333 --> 01:06.617
+And if tables order separately, one person's
+constraint might only affect one table.
+
+01:07.067 --> 01:13.669
+A team shares reports. Everyone can open a plain
+text file. One colleague can't open the fancy format.
+
+01:14.069 --> 01:15.696
+When would plain text take over?
+
+01:18.096 --> 01:25.639
+When everyone needs the same copy and switching is cheap.
+If crucial diagrams disappear, a second version might be worth making.
+
+01:26.089 --> 01:30.748
+Ask who can switch, who shares the choice,
+and what it costs to offer two versions.

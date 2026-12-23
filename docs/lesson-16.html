@@ -52,6 +52,20 @@
   footer nav{margin:1rem 0}
   @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
   @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+  #video{margin:1.3rem 0 1.6rem;scroll-margin-top:1rem}
+  #video figcaption{font-size:.93rem;color:var(--soft);margin-bottom:.55rem}
+  #video strong{color:var(--accent)}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:.5rem;outline:1px solid var(--rule)}
+  /* Leave room for native controls so captions stay below the diagrams. */
+  @supports (height:1cqw){
+    #video{container-type:inline-size}
+    video:not(:fullscreen){height:calc(56.25cqw + 80px);object-position:center top;background:#102421}
+  }
+  video:focus-visible{outline:3px solid var(--rust)}
+  video::cue{font-size:78%;background:rgba(10,35,30,.94);color:white}
+  #video details{border-top:0;border-bottom:1px solid var(--rule)}
+  #video summary{font-size:.93rem}
+  @media print{#video{display:none}}
 </style>
 <main>
 <nav aria-label="Course"><a href="index.html#lesson-16">Incerto · All lessons</a><span>Consequences · 16 / 16</span></nav>
@@ -59,6 +73,30 @@
 <div class="label">Ergodicity and the risk of ruin</div>
 <h1>Why does it matter who takes the risk a hundred times?</h1>
 <p class="note">Bring together the averages from Lesson 8 and the protected commitments from Lesson 13 to evaluate repeated risk.</p>
+<figure id="video">
+  <figcaption><strong>Ergodicity and the risk of ruin</strong> · Video · 1:46</figcaption>
+  <video controls playsinline preload="none" width="1920" height="1080" aria-label="Ergodicity and the risk of ruin" poster="video/lesson-16.webp" src="video/lesson-16.mp4">
+    <track kind="captions" label="English" srclang="en" src="video/lesson-16.vtt" default>
+  </video>
+  <details><summary>Video transcript</summary>
+    <p>A hundred people each play a game once. Each has a one percent chance of being eliminated.</p>
+    <p>On average, one person drops out. The others can keep playing.</p>
+    <p>Now one person plans to play a hundred times. Suppose she's eliminated in round twenty-eight.</p>
+    <p>She never gets round twenty-nine. Averaging across people can hide what happens along a single path through time.</p>
+    <p>Assume a fresh, independent one percent risk each round. Survival for one round is ninety-nine percent.</p>
+    <p>To survive twice, multiply point nine nine by itself. That gives a little over ninety-eight percent.</p>
+    <p>After a hundred rounds, is she more likely to be playing or out?</p>
+    <p>Raise point nine nine to the hundredth power. Only about thirty-seven percent survive. About sixty-three percent are out.</p>
+    <p>The question behind ergodicity is whether a long-run average on one path matches an average across many paths.</p>
+    <p>Even without elimination, the distinction matters. Start with a hundred coins. A fair toss adds or subtracts half your balance.</p>
+    <p>After two tosses, four equally likely paths average a hundred. But three finish below the starting point.</p>
+    <p>Follow one win with one loss. A hundred grows to a hundred and fifty, then falls to seventy-five.</p>
+    <p>Back to Mira. A second bakery might be profitable on average. The lease puts her first shop at risk.</p>
+    <p>What could she try before signing?</p>
+    <p>Rent a stall for a weekend. Cap the loss and check that no guarantee puts the original shop on the line.</p>
+    <p>Now try the final case. If the first attempt goes badly, will Mira still have a next move?</p>
+  </details>
+</figure>
 <p class="lead">A hundred people each try a game once. One person plans to play it a hundred times. Each round has a 1% chance of permanently ending that player’s game. Are the two plans equally reassuring?</p>
 </header>
 <p>Suppose player 28 is eliminated in the group. Player 29 can still take a turn. If you are playing alone and are eliminated on round 28, you never get round 29. Taleb makes this distinction with a casino in <cite>Skin in the Game</cite>.</p>

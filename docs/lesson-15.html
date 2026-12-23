@@ -52,6 +52,20 @@
   footer nav{margin:1rem 0}
   @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
   @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+  #video{margin:1.3rem 0 1.6rem;scroll-margin-top:1rem}
+  #video figcaption{font-size:.93rem;color:var(--soft);margin-bottom:.55rem}
+  #video strong{color:var(--accent)}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:.5rem;outline:1px solid var(--rule)}
+  /* Leave room for native controls so captions stay below the diagrams. */
+  @supports (height:1cqw){
+    #video{container-type:inline-size}
+    video:not(:fullscreen){height:calc(56.25cqw + 80px);object-position:center top;background:#102421}
+  }
+  video:focus-visible{outline:3px solid var(--rust)}
+  video::cue{font-size:78%;background:rgba(10,35,30,.94);color:white}
+  #video details{border-top:0;border-bottom:1px solid var(--rule)}
+  #video summary{font-size:.93rem}
+  @media print{#video{display:none}}
 </style>
 <main>
 <nav aria-label="Course"><a href="index.html#lesson-15">Incerto · All lessons</a><span>Consequences · 15 / 16</span></nav>
@@ -59,6 +73,29 @@
 <div class="label">The minority rule</div>
 <h1>How can a few people decide what everyone gets?</h1>
 <p class="note">Use Lesson 14’s attention to unequal consequences to explain a group choice from individual constraints.</p>
+<figure id="video">
+  <figcaption><strong>The minority rule</strong> · Video · 1:32</figcaption>
+  <video controls playsinline preload="none" width="1920" height="1080" aria-label="The minority rule" poster="video/lesson-15.webp" src="video/lesson-15.mp4">
+    <track kind="captions" label="English" srclang="en" src="video/lesson-15.vtt" default>
+  </video>
+  <details><summary>Video transcript</summary>
+    <p>Mira is packing twelve lunches for a meeting. Eleven guests prefer cheese but will also eat a vegetable sandwich.</p>
+    <p>One guest will only eat the vegetable sandwich.</p>
+    <p>If Mira has to send just one kind that everyone can eat, what should she pack?</p>
+    <p>Twelve vegetable sandwiches. A single constraint sets the menu, even though eleven people would have voted for cheese.</p>
+    <p>Taleb calls this the minority rule. What matters here is the difference in who can switch.</p>
+    <p>But why send only one kind? Vegetables cost four coins per lunch. That's forty-eight for everyone.</p>
+    <p>Cheese costs three. Eleven cheese and one vegetable cost thirty-seven, before any extra setup.</p>
+    <p>How much extra setup would erase that saving?</p>
+    <p>Eleven coins makes it a tie. If setup costs fifteen, two kinds cost fifty-two. A common menu is cheaper.</p>
+    <p>Now one guest can only eat cheese. Neither sandwich works for everyone.</p>
+    <p>And if tables order separately, one person's constraint might only affect one table.</p>
+    <p>A team shares reports. Everyone can open a plain text file. One colleague can't open the fancy format.</p>
+    <p>When would plain text take over?</p>
+    <p>When everyone needs the same copy and switching is cheap. If crucial diagrams disappear, a second version might be worth making.</p>
+    <p>Ask who can switch, who shares the choice, and what it costs to offer two versions.</p>
+  </details>
+</figure>
 <p class="lead">Mira is packing lunch for twelve people. Eleven prefer cheese but will also eat a vegetable sandwich. One will eat only the vegetable sandwich. Which sandwich should she pack if every box must be identical?</p>
 </header>
 <p>A vote on favourites gives cheese eleven votes. A question about what everyone can eat gives a different answer. Cheese leaves one person out. Vegetable works for all twelve.</p>

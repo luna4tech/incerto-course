@@ -52,6 +52,20 @@
   footer nav{margin:1rem 0}
   @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
   @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+  #video{margin:1.3rem 0 1.6rem;scroll-margin-top:1rem}
+  #video figcaption{font-size:.93rem;color:var(--soft);margin-bottom:.55rem}
+  #video strong{color:var(--accent)}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:.5rem;outline:1px solid var(--rule)}
+  /* Leave room for native controls so captions stay below the diagrams. */
+  @supports (height:1cqw){
+    #video{container-type:inline-size}
+    video:not(:fullscreen){height:calc(56.25cqw + 80px);object-position:center top;background:#102421}
+  }
+  video:focus-visible{outline:3px solid var(--rust)}
+  video::cue{font-size:78%;background:rgba(10,35,30,.94);color:white}
+  #video details{border-top:0;border-bottom:1px solid var(--rule)}
+  #video summary{font-size:.93rem}
+  @media print{#video{display:none}}
 </style>
 <main>
 <nav aria-label="Course"><a href="index.html#lesson-13">Incerto · All lessons</a><span>Consequences · 13 / 16</span></nav>
@@ -59,6 +73,28 @@
 <div class="label">Stoicism and the barbell strategy</div>
 <h1>What should you protect before taking a chance?</h1>
 <p class="note">Combine Lesson 9’s fragility test with Lesson 12’s options to protect what a failed experiment must leave intact.</p>
+<figure id="video">
+  <figcaption><strong>Stoicism and the barbell strategy</strong> · Video · 1:25</figcaption>
+  <video controls playsinline preload="none" width="1920" height="1080" aria-label="Stoicism and the barbell strategy" poster="video/lesson-13.webp" src="video/lesson-13.mp4">
+    <track kind="captions" label="English" srclang="en" src="video/lesson-13.vtt" default>
+  </video>
+  <details><summary>Video transcript</summary>
+    <p>Imagine your next experiment has already failed. Can you accept that loss? Can you still pay the bills?</p>
+    <p>Taleb draws on Seneca's practice of imagining loss. Composure helps. The landlord still wants the rent.</p>
+    <p>Mira has a thousand coins. She needs nine hundred for unavoidable bills.</p>
+    <p>She tries four new recipes. She can lose at most twenty coins on each trial.</p>
+    <p>If all four fail, how much is left?</p>
+    <p>Nine hundred and twenty coins. And if customers love one recipe, she can take prepaid orders for a bigger batch.</p>
+    <p>That's a barbell strategy. Protect essentials on one side. On the other, take small risks with room for a large gain.</p>
+    <p>Now a supplier offers a machine for just thirty coins today, plus thirty a month for a year.</p>
+    <p>That commits her to three hundred and ninety coins. The first payment tells you very little about the downside.</p>
+    <p>And a twenty coin trial can threaten the whole bakery if it could damage the only oven.</p>
+    <p>You have eight hours before a deadline. A reliable approach takes six. You want to test a faster method.</p>
+    <p>How could you protect the deadline?</p>
+    <p>Reserve the six hours. Test on a copy for at most two, so a failure can't destroy the original.</p>
+    <p>Start with what must survive. Let that determine how much you can put at risk.</p>
+  </details>
+</figure>
 <p class="lead">Mira has 1,000 coins. She needs 900 for wages, rent and ingredients before the next receipts arrive. How adventurous can she afford to be with a new line of pastries?</p>
 </header>
 <p>First imagine the experiment has already failed. On Monday morning, can she still pay the team, open the shop and bake the usual bread?</p>

@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00.530 --> 00:05.757
+A hundred people each play a game once. Each
+has a one percent chance of being eliminated.
+
+00:06.157 --> 00:09.988
+On average, one person drops out.
+The others can keep playing.
+
+00:10.388 --> 00:16.158
+Now one person plans to play a hundred times.
+Suppose she's eliminated in round twenty-eight.
+
+00:16.558 --> 00:22.881
+She never gets round twenty-nine. Averaging across people
+can hide what happens along a single path through time.
+
+00:23.381 --> 00:30.161
+Assume a fresh, independent one percent risk each round.
+Survival for one round is ninety-nine percent.
+
+00:30.561 --> 00:36.867
+To survive twice, multiply point nine nine by itself.
+That gives a little over ninety-eight percent.
+
+00:37.267 --> 00:40.812
+After a hundred rounds, is she
+more likely to be playing or out?
+
+00:43.412 --> 00:50.767
+Raise point nine nine to the hundredth power. Only about
+thirty-seven percent survive. About sixty-three percent are out.
+
+00:51.267 --> 00:58.569
+The question behind ergodicity is whether a long-run
+average on one path matches an average across many paths.
+
+00:58.969 --> 01:07.008
+Even without elimination, the distinction matters. Start with a
+hundred coins. A fair toss adds or subtracts half your balance.
+
+01:07.408 --> 01:13.842
+After two tosses, four equally likely paths average
+a hundred. But three finish below the starting point.
+
+01:14.242 --> 01:20.610
+Follow one win with one loss. A hundred grows to
+a hundred and fifty, then falls to seventy-five.
+
+01:21.060 --> 01:27.099
+Back to Mira. A second bakery might be profitable
+on average. The lease puts her first shop at risk.
+
+01:27.499 --> 01:29.146
+What could she try before signing?
+
+01:31.746 --> 01:38.142
+Rent a stall for a weekend. Cap the loss and check
+that no guarantee puts the original shop on the line.
+
+01:38.592 --> 01:44.257
+Now try the final case. If the first attempt
+goes badly, will Mira still have a next move?
