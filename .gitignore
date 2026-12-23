@@ -16,4 +16,9 @@
 !/docs/index.html
 !/docs/lesson-??.html
 !/docs/final-task.html
+!/docs/video/
+/docs/video/*
+!/docs/video/lesson-??.mp4
+!/docs/video/lesson-??.vtt
+!/docs/video/lesson-??.webp
 *.pdf

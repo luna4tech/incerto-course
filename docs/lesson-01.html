@@ -52,6 +52,15 @@
   footer nav{margin:1rem 0}
   @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
   @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+  #video{margin:1.3rem 0 1.6rem;scroll-margin-top:1rem}
+  #video figcaption{font-size:.93rem;color:var(--soft);margin-bottom:.55rem}
+  #video strong{color:var(--accent)}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:.5rem;outline:1px solid var(--rule)}
+  video:focus-visible{outline:3px solid var(--rust)}
+  video::cue{font-size:78%;background:rgba(10,35,30,.94);color:white}
+  #video details{border-top:0;border-bottom:1px solid var(--rule)}
+  #video summary{font-size:.93rem}
+  @media print{#video{display:none}}
 </style>
 <main>
 <nav aria-label="Course"><a href="index.html#lesson-01">Incerto · All lessons</a><span>Evidence · 01 / 16</span></nav>
@@ -59,6 +68,38 @@
 <div class="label">Luck and skill</div>
 <h1>Was the baker skilled, lucky, or both?</h1>
 <p class="note">You’ll learn to judge a decision using only the information available when it was made. No probability background needed.</p>
+<figure id="video">
+  <figcaption><strong>Luck and skill</strong> · Video · 2:01</figcaption>
+  <video controls playsinline preload="none" width="1920" height="1080" aria-label="Luck and skill" poster="video/lesson-01.webp" src="video/lesson-01.mp4">
+    <track kind="captions" label="English" srclang="en" src="video/lesson-01.vtt" default>
+  </video>
+  <details><summary>Video transcript</summary>
+    <p>Every Saturday, Mira sells about eighty loaves of bread.</p>
+    <p>This Saturday, she baked a hundred and sixty. By noon, every loaf was gone.</p>
+    <p>Would you hire her to forecast demand for your shop?</p>
+    <p>Go back to Friday, when she ordered the flour. Imagine two versions of that evening.</p>
+    <p>In the first, a conference has already paid for eighty extra loaves.</p>
+    <p>She checks the oven space and the cost of another shift. The bigger batch makes sense.</p>
+    <p>In the second version, there are no extra orders. She doubles the batch on a whim.</p>
+    <p>On Saturday, a tour bus breaks down outside. Eighty passengers buy a loaf each.</p>
+    <p>Same sales, same price. Only the first Friday gives us evidence of planning.</p>
+    <p>Taleb calls these alternative histories. How else could Saturday have gone?</p>
+    <p>Keep the unplanned batch. If the bus never comes, how many loaves are left?</p>
+    <p>The regulars buy eighty. That leaves eighty on the shelf.</p>
+    <p>If thirty passengers buy bread, she sells a hundred and ten. Fifty remain.</p>
+    <p>We haven't assigned odds to these Saturdays. We're seeing what depended on luck.</p>
+    <p>Now change one thing on Friday. A café offers to take whatever is left.</p>
+    <p>It pays enough to cover her extra costs. The risk falls. Her forecasting skill hasn't changed.</p>
+    <p>To test her skill, write down her prediction before each weekend.</p>
+    <p>Compare it with a simple rule. Use last week's sales.</p>
+    <p>Over many similar weekends, count both leftovers and customers turned away.</p>
+    <p>Try this. A team skips rehearsal for a live demonstration. Everything works.</p>
+    <p>What would you ask before recommending they skip rehearsal again?</p>
+    <p>Had they tested this version? What could failure cost? Was a recording ready?</p>
+    <p>Judge the choice with the information available then. Replay it with different luck.</p>
+    <p>What if the evidence we're missing is an entire street of failed bakeries?</p>
+  </details>
+</figure>
 <p class="lead">Mira baked twice as much bread as usual on Saturday. By noon she had sold every loaf. Would you hire her to forecast demand for your shop?</p>
 </header>
 <p>Set aside the fact that she sold out. What would you want to know about Friday evening, when she ordered the flour?</p>

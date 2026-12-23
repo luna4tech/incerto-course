@@ -52,6 +52,15 @@
   footer nav{margin:1rem 0}
   @media(max-width:450px){table{font-size:.86rem}th,td{padding:.45rem .2rem}body{font-size:1rem}}
   @media print{nav,button,input{display:none}h2{break-after:avoid}section,aside,table{break-inside:avoid}}
+  #video{margin:1.3rem 0 1.6rem;scroll-margin-top:1rem}
+  #video figcaption{font-size:.93rem;color:var(--soft);margin-bottom:.55rem}
+  #video strong{color:var(--accent)}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:.5rem;outline:1px solid var(--rule)}
+  video:focus-visible{outline:3px solid var(--rust)}
+  video::cue{font-size:78%;background:rgba(10,35,30,.94);color:white}
+  #video details{border-top:0;border-bottom:1px solid var(--rule)}
+  #video summary{font-size:.93rem}
+  @media print{#video{display:none}}
 </style>
 <main>
 <nav aria-label="Course"><a href="index.html#lesson-02">Incerto · All lessons</a><span>Evidence · 02 / 16</span></nav>
@@ -59,6 +68,39 @@
 <div class="label">Survivorship bias</div>
 <h1>Whose story is missing?</h1>
 <p class="note">Use Lesson 1’s alternative histories to identify a missing comparison group.</p>
+<figure id="video">
+  <figcaption><strong>Survivorship bias</strong> · Video · 2:12</figcaption>
+  <video controls playsinline preload="none" width="1920" height="1080" aria-label="Survivorship bias" poster="video/lesson-02.webp" src="video/lesson-02.mp4">
+    <track kind="captions" label="English" srclang="en" src="video/lesson-02.vtt" default>
+  </video>
+  <details><summary>Video transcript</summary>
+    <p>Mira interviews every bakery still open on her street. There are ten.</p>
+    <p>Eight expanded in their first year. That's eighty percent.</p>
+    <p>Does expanding give a new bakery an eighty percent chance of surviving?</p>
+    <p>Here's the catch. Mira began with the survivors and asked how many had expanded.</p>
+    <p>She needs to start with everyone who expanded, and ask how many survived.</p>
+    <p>The same eight shops appear in both questions. The group we divide by changes.</p>
+    <p>Taleb tells a story about paintings of people who prayed and survived a shipwreck.</p>
+    <p>A visitor asks where the paintings are of those who prayed and drowned.</p>
+    <p>Those people can't tell us what happened. Taleb calls this silent evidence.</p>
+    <p>When surviving makes your story more likely to be heard, we get survivorship bias.</p>
+    <p>Let's rebuild the street. Five years ago, forty bakeries expanded. Ten stayed small.</p>
+    <p>Eight of the forty that expanded are still open. That's twenty percent.</p>
+    <p>Two of the ten smaller shops survived. How do they compare?</p>
+    <p>Two out of ten is also twenty percent. Both groups did equally well.</p>
+    <p>We saw four times as many survivors who expanded because four times as many tried it.</p>
+    <p>Now imagine only twenty expanded and thirty stayed small. Keep the same ten survivors.</p>
+    <p>Expansion looks better. Forty percent survived, compared with about seven percent.</p>
+    <p>If forty five expanded, the smaller shops come out ahead. Same interviews. Opposite impression.</p>
+    <p>Even full records can't tell us whether expansion caused success. Rent or savings might differ.</p>
+    <p>Your turn. Nine out of twelve award winning apps launched for free.</p>
+    <p>Which numbers would you need to compare their chances with paid apps?</p>
+    <p>Count every eligible free app and every eligible paid app, even those later withdrawn.</p>
+    <p>Nine wins out of nine would be perfect. Nine out of nine hundred is just one percent.</p>
+    <p>Before learning from the winners, find everyone who had a chance to win.</p>
+    <p>And even with complete records, how do we choose between two convincing stories?</p>
+  </details>
+</figure>
 <p class="lead">Of the ten bakeries still open on Mira’s street, eight expanded early. Does that give a new bakery an 80% chance of surviving if it expands?</p>
 </header>
 <p>The first sentence starts at the end. We found the survivors and asked what they did. Mira needs to start at the beginning, find everyone who expanded and ask how many survived.</p>
